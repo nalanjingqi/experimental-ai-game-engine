@@ -1,0 +1,7 @@
+{
+  "fields": {
+    "WaterFlowScale": 0.73,
+    "WaterResistanceScale": 0.79
+  },
+  "source": "Venus Engine starter defaults"
+}

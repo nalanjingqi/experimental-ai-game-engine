@@ -1,0 +1,40 @@
+{
+  "trial": {
+    "wind_to_deg": 270,
+    "headwind_mps": 7.0,
+    "current_mps": 0.36,
+    "weather": "clear",
+    "time_of_day_hours": 12.0
+  },
+  "balance_trial": {
+    "wind_to_deg": 180,
+    "wind_mps": 7.0,
+    "current_mps": 0.4
+  },
+  "gust_trial": {
+    "wind_to_deg": 180,
+    "wind_mps": 7.0,
+    "current_mps": 0.4,
+    "onset_s": 10.0,
+    "peak_mps": 15.0,
+    "rise_s": 2.5,
+    "hold_s": 3.0,
+    "fall_s": 3.5
+  },
+  "freight_trial": {
+    "wind_to_deg": 258,
+    "wind_mps": 6.8,
+    "current_mps": 0.4
+  },
+  "berth": {
+    "id": "berth.north",
+    "name": "Berth North",
+    "xz_m": [
+      10.0,
+      -2.25
+    ],
+    "radius_m": 0.8,
+    "stop_mps": 0.1,
+    "hold_s": 1.0
+  }
+}

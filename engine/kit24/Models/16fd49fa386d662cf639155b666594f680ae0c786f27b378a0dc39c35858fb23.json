@@ -1,0 +1,31 @@
+{
+  "id": "model.16fd49fa386d662cf639155b666594f680ae0c786f27b378a0dc39c35858fb23",
+  "category": "model",
+  "file": "Models/16fd49fa386d662cf639155b666594f680ae0c786f27b378a0dc39c35858fb23.glb",
+  "sha256": "16fd49fa386d662cf639155b666594f680ae0c786f27b378a0dc39c35858fb23",
+  "name": "Mist Beacon LOD",
+  "bytes": 43044,
+  "details": {
+    "bounds": [
+      [
+        -4.400000095367432,
+        0.0,
+        -4.400000095367432
+      ],
+      [
+        4.400000095367432,
+        26.320000043071634,
+        4.400000095367432
+      ]
+    ],
+    "triangles": 1072,
+    "vertices": 917,
+    "meshes": 9,
+    "instances": 9,
+    "materials": 6,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

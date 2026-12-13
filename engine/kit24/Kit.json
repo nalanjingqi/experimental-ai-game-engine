@@ -1,0 +1,669 @@
+{
+  "tower": {
+    "lod0": {
+      "name": "Mist Beacon",
+      "dry_run": false,
+      "plan": {
+        "parts": 64,
+        "expanded_parts": 64,
+        "cutters": [],
+        "estimated_base_triangles": 2016
+      },
+      "recipe": "Models/Blender/Mist_Beacon-2178cd4c6fc5/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 64,
+        "materials": 8,
+        "vertices": 1104,
+        "triangles": 1956,
+        "bounds": [
+          [
+            -4.400000095367432,
+            0.0,
+            -4.400000095367432
+          ],
+          [
+            4.400000095367432,
+            26.31999969482422,
+            4.400000095367432
+          ]
+        ],
+        "size_m": [
+          8.800000190734863,
+          26.31999969482422,
+          8.800000190734863
+        ]
+      },
+      "blend": "Models/Blender/Mist_Beacon-2178cd4c6fc5/Mist_Beacon.blend",
+      "glb": "Models/Blender/Mist_Beacon-2178cd4c6fc5/Mist_Beacon.glb",
+      "asset": "model.de5103c1eeda585856a7b942a235ac63e52207c69290ce422dffaba12a1cf780",
+      "recipe_reused": false,
+      "source_id": "source.5298fcb8cfc242c6845ddc8d9418ddc8",
+      "logical_id": "logical.cb25f25c26fa45c8996e531f2ec03c1d",
+      "version": 1,
+      "source_sha256": "408d094a0180f1301b37c7ec1f5a42027fda2971c0f973f4aa602b7f5e54d6d3",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Mist_Beacon-2178cd4c6fc5/Mist_Beacon.blend"
+    },
+    "lod1": {
+      "name": "Mist Beacon LOD",
+      "dry_run": false,
+      "plan": {
+        "parts": 9,
+        "expanded_parts": 9,
+        "cutters": [],
+        "estimated_base_triangles": 1104
+      },
+      "recipe": "Models/Blender/Mist_Beacon_LOD-d713d98de906/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 9,
+        "materials": 6,
+        "vertices": 552,
+        "triangles": 1072,
+        "bounds": [
+          [
+            -4.400000095367432,
+            0.0,
+            -4.400000095367432
+          ],
+          [
+            4.400000095367432,
+            26.31999969482422,
+            4.400000095367432
+          ]
+        ],
+        "size_m": [
+          8.800000190734863,
+          26.31999969482422,
+          8.800000190734863
+        ]
+      },
+      "blend": "Models/Blender/Mist_Beacon_LOD-d713d98de906/Mist_Beacon_LOD.blend",
+      "glb": "Models/Blender/Mist_Beacon_LOD-d713d98de906/Mist_Beacon_LOD.glb",
+      "asset": "model.16fd49fa386d662cf639155b666594f680ae0c786f27b378a0dc39c35858fb23",
+      "recipe_reused": false,
+      "source_id": "source.c21149e04eac42498a6724583e77f797",
+      "logical_id": "logical.79ad262a6bb2430fa47f71f2c3cfe818",
+      "version": 1,
+      "source_sha256": "1c7548ca80ad7a0e42bf3492394162700b4d2082c492fbb7eb43460c565944dd",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Mist_Beacon_LOD-d713d98de906/Mist_Beacon_LOD.blend"
+    },
+    "module": {
+      "unit": "m",
+      "up": "Y",
+      "sockets_m": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          14.84,
+          3.5
+        ]
+      ],
+      "proxy_box_m": [
+        8.800000190734863,
+        26.31999969482422,
+        8.800000190734863
+      ],
+      "style": "lagoon",
+      "kind": "tower",
+      "proxy_center_m": [
+        0.0,
+        13.15999984741211,
+        0.0
+      ]
+    }
+  },
+  "cypress": {
+    "lod0": {
+      "name": "Ridge Pine",
+      "dry_run": false,
+      "plan": {
+        "parts": 5,
+        "expanded_parts": 5,
+        "cutters": [],
+        "estimated_base_triangles": 160
+      },
+      "recipe": "Models/Blender/Ridge_Pine-21cef66bfd7a/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 5,
+        "materials": 3,
+        "vertices": 56,
+        "triangles": 92,
+        "bounds": [
+          [
+            -1.6086310148239136,
+            0.0,
+            -1.649999976158142
+          ],
+          [
+            1.6086310148239136,
+            7.574999809265137,
+            1.4865986108779907
+          ]
+        ],
+        "size_m": [
+          3.217262029647827,
+          7.574999809265137,
+          3.136598587036133
+        ]
+      },
+      "blend": "Models/Blender/Ridge_Pine-21cef66bfd7a/Ridge_Pine.blend",
+      "glb": "Models/Blender/Ridge_Pine-21cef66bfd7a/Ridge_Pine.glb",
+      "asset": "model.d2a0b25ccd377f3745c22e04c2779bd6081cdcc7c1fa829094e147cfde57c136",
+      "recipe_reused": false,
+      "source_id": "source.e84deac764674e839ad42926d88b204a",
+      "logical_id": "logical.3b3c8ed5cfff437db82967b69e05b7b1",
+      "version": 1,
+      "source_sha256": "91e8a6c7971376887996432af4c7e6b5e925ca8c375c4aa13433c5059439dbbe",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Ridge_Pine-21cef66bfd7a/Ridge_Pine.blend"
+    },
+    "lod1": {
+      "name": "Ridge Pine LOD",
+      "dry_run": false,
+      "plan": {
+        "parts": 2,
+        "expanded_parts": 2,
+        "cutters": [],
+        "estimated_base_triangles": 76
+      },
+      "recipe": "Models/Blender/Ridge_Pine_LOD-3fef69204485/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 2,
+        "materials": 2,
+        "vertices": 32,
+        "triangles": 56,
+        "bounds": [
+          [
+            -1.6086310148239136,
+            0.0,
+            -1.649999976158142
+          ],
+          [
+            1.6086310148239136,
+            6.100000381469727,
+            1.4865986108779907
+          ]
+        ],
+        "size_m": [
+          3.217262029647827,
+          6.100000381469727,
+          3.136598587036133
+        ]
+      },
+      "blend": "Models/Blender/Ridge_Pine_LOD-3fef69204485/Ridge_Pine_LOD.blend",
+      "glb": "Models/Blender/Ridge_Pine_LOD-3fef69204485/Ridge_Pine_LOD.glb",
+      "asset": "model.559955ab0b3700c01aa419c3004ae39a4ac837ca294dcfe1dda95a2ef3d55930",
+      "recipe_reused": false,
+      "source_id": "source.c3b1ce84662e4212a76af04dfa80e72a",
+      "logical_id": "logical.b80a55a72ad44fcd8608518bf4af1b6c",
+      "version": 1,
+      "source_sha256": "ef03609de38f2bd33a50f2b83851801935f732e077dcbc70523394fdfa7885ca",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Ridge_Pine_LOD-3fef69204485/Ridge_Pine_LOD.blend"
+    },
+    "module": {
+      "unit": "m",
+      "up": "Y",
+      "sockets_m": [],
+      "proxy_box_m": [
+        3.217262029647827,
+        7.574999809265137,
+        3.136598587036133
+      ],
+      "style": "lagoon",
+      "kind": "cypress",
+      "proxy_center_m": [
+        0.0,
+        3.7874999046325684,
+        -0.08170068264007568
+      ]
+    }
+  },
+  "bridge": {
+    "lod0": {
+      "name": "Tide Bridge",
+      "dry_run": false,
+      "plan": {
+        "parts": 46,
+        "expanded_parts": 46,
+        "cutters": [],
+        "estimated_base_triangles": 864
+      },
+      "recipe": "Models/Blender/Tide_Bridge-cbb43a7a27cf/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 46,
+        "materials": 6,
+        "vertices": 476,
+        "triangles": 768,
+        "bounds": [
+          [
+            -2.1000001430511475,
+            -0.42000001668930054,
+            -4.0
+          ],
+          [
+            2.1000001430511475,
+            1.4299999475479126,
+            4.0
+          ]
+        ],
+        "size_m": [
+          4.200000286102295,
+          1.8499999642372131,
+          8.0
+        ]
+      },
+      "blend": "Models/Blender/Tide_Bridge-cbb43a7a27cf/Tide_Bridge.blend",
+      "glb": "Models/Blender/Tide_Bridge-cbb43a7a27cf/Tide_Bridge.glb",
+      "asset": "model.4c2ddcca85cde2db556d549a785635acd6be8325bcf5066bb114390a9c017cc4",
+      "recipe_reused": false,
+      "source_id": "source.98cc51d8e2db4c6ba0b2d2c7757e0389",
+      "logical_id": "logical.040625b5740543e5a90d44ff618fa88e",
+      "version": 1,
+      "source_sha256": "37e39f29264b6bc7619f62179e69bc4ac640cffbc3f76f659fd17db50cd85b2d",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Tide_Bridge-cbb43a7a27cf/Tide_Bridge.blend"
+    },
+    "lod1": {
+      "name": "Tide Bridge LOD",
+      "dry_run": false,
+      "plan": {
+        "parts": 15,
+        "expanded_parts": 15,
+        "cutters": [],
+        "estimated_base_triangles": 284
+      },
+      "recipe": "Models/Blender/Tide_Bridge_LOD-73e3d767bb12/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 15,
+        "materials": 6,
+        "vertices": 156,
+        "triangles": 252,
+        "bounds": [
+          [
+            -2.1000001430511475,
+            -0.42000001668930054,
+            -4.0
+          ],
+          [
+            2.1000001430511475,
+            1.4299999475479126,
+            4.0
+          ]
+        ],
+        "size_m": [
+          4.200000286102295,
+          1.8499999642372131,
+          8.0
+        ]
+      },
+      "blend": "Models/Blender/Tide_Bridge_LOD-73e3d767bb12/Tide_Bridge_LOD.blend",
+      "glb": "Models/Blender/Tide_Bridge_LOD-73e3d767bb12/Tide_Bridge_LOD.glb",
+      "asset": "model.76c9b275bcf55de977eda3bcb42e40899ade5d760a7b157b1dcd318941fb71ea",
+      "recipe_reused": false,
+      "source_id": "source.b91244db28924425be879f224e13f362",
+      "logical_id": "logical.7db5914a2b0947e698ed56920113af33",
+      "version": 1,
+      "source_sha256": "dd105b9568780a9d1d4d8eeb7574ab5588dc28ea345152f740e7194f70a6ce3c",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Tide_Bridge_LOD-73e3d767bb12/Tide_Bridge_LOD.blend"
+    },
+    "module": {
+      "unit": "m",
+      "up": "Y",
+      "sockets_m": [
+        [
+          0,
+          0,
+          -4.0
+        ],
+        [
+          0,
+          0,
+          4.0
+        ]
+      ],
+      "proxy_box_m": [
+        4.200000286102295,
+        1.8499999642372131,
+        8.0
+      ],
+      "style": "lagoon",
+      "kind": "bridge",
+      "proxy_center_m": [
+        0.0,
+        0.504999965429306,
+        0.0
+      ]
+    }
+  },
+  "pavilion": {
+    "lod0": {
+      "name": "Wind Pavilion",
+      "dry_run": false,
+      "plan": {
+        "parts": 20,
+        "expanded_parts": 20,
+        "cutters": [],
+        "estimated_base_triangles": 364
+      },
+      "recipe": "Models/Blender/Wind_Pavilion-ab1583a4adbe/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 20,
+        "materials": 6,
+        "vertices": 210,
+        "triangles": 340,
+        "bounds": [
+          [
+            -4.300000190734863,
+            0.0,
+            -4.300000190734863
+          ],
+          [
+            4.300000190734863,
+            6.949999809265137,
+            4.300000190734863
+          ]
+        ],
+        "size_m": [
+          8.600000381469727,
+          6.949999809265137,
+          8.600000381469727
+        ]
+      },
+      "blend": "Models/Blender/Wind_Pavilion-ab1583a4adbe/Wind_Pavilion.blend",
+      "glb": "Models/Blender/Wind_Pavilion-ab1583a4adbe/Wind_Pavilion.glb",
+      "asset": "model.2137fc2071e5b7b3342eb187bf5ba2db4401108658f2cf93243c3950fc5ba53f",
+      "recipe_reused": false,
+      "source_id": "source.1763474595404e01a1a5edd1d7cc68fb",
+      "logical_id": "logical.277d4a06ff0843b5819082f53458596f",
+      "version": 1,
+      "source_sha256": "5059f3f15fa9c9a4ab1fa0a42fb17736b757440f40ce25d5558e8da9ba357b57",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Wind_Pavilion-ab1583a4adbe/Wind_Pavilion.blend"
+    },
+    "module": {
+      "unit": "m",
+      "up": "Y",
+      "sockets_m": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          -4
+        ]
+      ],
+      "proxy_box_m": [
+        8.600000381469727,
+        6.949999809265137,
+        8.600000381469727
+      ],
+      "style": "lagoon",
+      "kind": "pavilion",
+      "proxy_center_m": [
+        0.0,
+        3.4749999046325684,
+        0.0
+      ]
+    }
+  },
+  "boat": {
+    "lod0": {
+      "name": "Skiff",
+      "dry_run": false,
+      "plan": {
+        "parts": 16,
+        "expanded_parts": 16,
+        "cutters": [],
+        "estimated_base_triangles": 316
+      },
+      "recipe": "Models/Blender/Skiff-75566bcfeadb/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 16,
+        "materials": 6,
+        "vertices": 178,
+        "triangles": 292,
+        "bounds": [
+          [
+            -3.049999952316284,
+            0.09000001847743988,
+            -4.949999809265137
+          ],
+          [
+            3.049999952316284,
+            10.199999809265137,
+            4.949999809265137
+          ]
+        ],
+        "size_m": [
+          6.099999904632568,
+          10.109999790787697,
+          9.899999618530273
+        ]
+      },
+      "blend": "Models/Blender/Skiff-75566bcfeadb/Skiff.blend",
+      "glb": "Models/Blender/Skiff-75566bcfeadb/Skiff.glb",
+      "asset": "model.efc9055c7767be04e8d2f02890da0794ccddf9a8fa09700bd2066adabb82b497",
+      "recipe_reused": false,
+      "source_id": "source.084a3e25e64f4a01adf0849ddaf7715d",
+      "logical_id": "logical.4e0c2aadcf5a4c10882d6438e5a5c12c",
+      "version": 1,
+      "source_sha256": "52f72ab07c433888368f511d821381441d9086cc1f460d5e41fc7b20731fde37",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Skiff-75566bcfeadb/Skiff.blend"
+    },
+    "module": {
+      "unit": "m",
+      "up": "Y",
+      "sockets_m": [
+        [
+          0,
+          1.2,
+          4
+        ]
+      ],
+      "proxy_box_m": [
+        6.099999904632568,
+        10.109999790787697,
+        9.899999618530273
+      ],
+      "style": "lagoon",
+      "kind": "boat",
+      "proxy_center_m": [
+        0.0,
+        5.144999913871288,
+        0.0
+      ]
+    }
+  },
+  "maple": {
+    "lod0": {
+      "name": "Amber Maple",
+      "dry_run": false,
+      "plan": {
+        "parts": 10,
+        "expanded_parts": 10,
+        "cutters": [],
+        "estimated_base_triangles": 520
+      },
+      "recipe": "Models/Blender/Amber_Maple-90d7e0269766/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 10,
+        "materials": 8,
+        "vertices": 222,
+        "triangles": 404,
+        "bounds": [
+          [
+            -3.6599998474121094,
+            0.0,
+            -3.0500001907348633
+          ],
+          [
+            3.4499998092651367,
+            7.850000381469727,
+            3.179999828338623
+          ]
+        ],
+        "size_m": [
+          7.109999656677246,
+          7.850000381469727,
+          6.230000019073486
+        ]
+      },
+      "blend": "Models/Blender/Amber_Maple-90d7e0269766/Amber_Maple.blend",
+      "glb": "Models/Blender/Amber_Maple-90d7e0269766/Amber_Maple.glb",
+      "asset": "model.570a07795a43e6bb499213c36d2d288686b1905a610dc4e9cac86840f65596b4",
+      "recipe_reused": false,
+      "source_id": "source.912cc22f9121486e85fb5856dbf05ba6",
+      "logical_id": "logical.f17841618d8d4fb8986bef6f9648e532",
+      "version": 1,
+      "source_sha256": "5228c6496448cda36f741077dfd829436242b38ae20d01e5f9917ded91291d98",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Amber_Maple-90d7e0269766/Amber_Maple.blend"
+    },
+    "lod1": {
+      "name": "Amber Maple LOD",
+      "dry_run": false,
+      "plan": {
+        "parts": 6,
+        "expanded_parts": 6,
+        "cutters": [],
+        "estimated_base_triangles": 264
+      },
+      "recipe": "Models/Blender/Amber_Maple_LOD-baa52ec2ea13/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 6,
+        "materials": 4,
+        "vertices": 118,
+        "triangles": 212,
+        "bounds": [
+          [
+            -3.6599998474121094,
+            0.0,
+            -2.75
+          ],
+          [
+            3.4499998092651367,
+            7.449999809265137,
+            2.75
+          ]
+        ],
+        "size_m": [
+          7.109999656677246,
+          7.449999809265137,
+          5.5
+        ]
+      },
+      "blend": "Models/Blender/Amber_Maple_LOD-baa52ec2ea13/Amber_Maple_LOD.blend",
+      "glb": "Models/Blender/Amber_Maple_LOD-baa52ec2ea13/Amber_Maple_LOD.glb",
+      "asset": "model.be27ada124fb01e541b1454b46a4c2896c47b7e9ee348d39cfcfd63ea193e10f",
+      "recipe_reused": false,
+      "source_id": "source.c29ecd8775304c9380e2e38acb382957",
+      "logical_id": "logical.0677084b14544f72be4dc2910ca1c262",
+      "version": 1,
+      "source_sha256": "3ae706b48db97b308c225641009286fed696e20b905d29319f6a01aa3d83c070",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Amber_Maple_LOD-baa52ec2ea13/Amber_Maple_LOD.blend"
+    },
+    "module": {
+      "unit": "m",
+      "up": "Y",
+      "sockets_m": [],
+      "proxy_box_m": [
+        7.109999656677246,
+        7.850000381469727,
+        6.230000019073486
+      ],
+      "style": "lagoon",
+      "kind": "maple",
+      "proxy_center_m": [
+        -0.10500001907348633,
+        3.9250001907348633,
+        0.06499981880187988
+      ]
+    }
+  },
+  "ring": {
+    "lod0": {
+      "name": "Wind Ring",
+      "dry_run": false,
+      "plan": {
+        "parts": 15,
+        "expanded_parts": 15,
+        "cutters": [],
+        "estimated_base_triangles": 2736
+      },
+      "recipe": "Models/Blender/Wind_Ring-37216c223906/recipe.json",
+      "stats": {
+        "blender": "5.2.1 LTS",
+        "objects": 15,
+        "materials": 4,
+        "vertices": 1392,
+        "triangles": 2736,
+        "bounds": [
+          [
+            -0.30000001192092896,
+            -0.4318377375602722,
+            -4.931838035583496
+          ],
+          [
+            0.30000001192092896,
+            9.431838035583496,
+            4.931838035583496
+          ]
+        ],
+        "size_m": [
+          0.6000000238418579,
+          9.863675773143768,
+          9.863676071166992
+        ]
+      },
+      "blend": "Models/Blender/Wind_Ring-37216c223906/Wind_Ring.blend",
+      "glb": "Models/Blender/Wind_Ring-37216c223906/Wind_Ring.glb",
+      "asset": "model.06f23ace03d3d3283efe4efd39f4242647ef70d3d22404975dd9327a7c6e0ff7",
+      "recipe_reused": false,
+      "source_id": "source.aecf7e77e1f04495ac9e534a5f08c233",
+      "logical_id": "logical.c1353390f642408ebebf1d898817864d",
+      "version": 1,
+      "source_sha256": "9016ba13444da89e1fa30732968fbea301c46d106c48d66136dafa01bada3584",
+      "blender_version": "5.2.1 LTS",
+      "source_path": "Models/Blender/Wind_Ring-37216c223906/Wind_Ring.blend"
+    },
+    "module": {
+      "unit": "m",
+      "up": "Y",
+      "sockets_m": [],
+      "proxy_box_m": [
+        0.6000000238418579,
+        9.863675773143768,
+        9.863676071166992
+      ],
+      "style": "lagoon",
+      "kind": "ring",
+      "proxy_center_m": [
+        0.0,
+        4.500000149011612,
+        0.0
+      ]
+    }
+  }
+}

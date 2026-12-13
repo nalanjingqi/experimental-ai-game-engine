@@ -1,0 +1,24 @@
+{
+  "format": "venus.archive-animation/1",
+  "members": [
+    {
+      "kind": "animation_bank",
+      "path": "Animation/PlayerClipIndex.json",
+      "sha256": "e8f0c1b3c2a24c5a32d1542db0dfac8051a434b0f4600d850c734100b4752eb1",
+      "skeletal_clips": [
+        "idle",
+        "walk",
+        "run",
+        "dash",
+        "crouch",
+        "jump",
+        "glide",
+        "swim",
+        "climb",
+        "wave",
+        "fall",
+        "land"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "name": "Amber Maple LOD",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        1.85,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 0.32,
+      "height_m": 3.7,
+      "segments": 12
+    },
+    {
+      "id": "p1",
+      "shape": "box",
+      "at_xyz": [
+        -0.8,
+        3.23,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.29,
+        2.8,
+        0.32
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        42
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "box",
+      "at_xyz": [
+        0.8,
+        3.23,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.29,
+        2.8,
+        0.32
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -42
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "sphere",
+      "at_xyz": [
+        0,
+        4.7,
+        0
+      ],
+      "material": {
+        "base_color": "#28624F",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 2.75,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p4",
+      "shape": "sphere",
+      "at_xyz": [
+        -1.76,
+        4.28,
+        -0.4
+      ],
+      "material": {
+        "base_color": "#66A978",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.9,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p5",
+      "shape": "sphere",
+      "at_xyz": [
+        1.9,
+        4.5,
+        0.55
+      ],
+      "material": {
+        "base_color": "#D19937",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.55,
+      "segments": 8,
+      "smooth": false
+    }
+  ]
+}

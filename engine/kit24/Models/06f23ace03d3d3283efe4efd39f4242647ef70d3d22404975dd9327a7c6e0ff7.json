@@ -1,0 +1,31 @@
+{
+  "id": "model.06f23ace03d3d3283efe4efd39f4242647ef70d3d22404975dd9327a7c6e0ff7",
+  "category": "model",
+  "file": "Models/06f23ace03d3d3283efe4efd39f4242647ef70d3d22404975dd9327a7c6e0ff7.glb",
+  "sha256": "06f23ace03d3d3283efe4efd39f4242647ef70d3d22404975dd9327a7c6e0ff7",
+  "name": "Wind Ring",
+  "bytes": 73712,
+  "details": {
+    "bounds": [
+      [
+        -0.30000001192092896,
+        -0.4318376800619259,
+        -4.931837872007618
+      ],
+      [
+        0.30000001192092896,
+        9.431837876234278,
+        4.931837870051731
+      ]
+    ],
+    "triangles": 2736,
+    "vertices": 1731,
+    "meshes": 15,
+    "instances": 15,
+    "materials": 4,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

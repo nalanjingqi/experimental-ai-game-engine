@@ -1,0 +1,376 @@
+{
+  "name": "Skiff",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        0.3,
+        0
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        2.1,
+        0.42,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p1",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        0.74,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        2.9,
+        0.42,
+        9
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        1.1,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        3.3,
+        0.42,
+        9.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        1.26,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        3.4,
+        0.42,
+        9.9
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p4",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        5.6,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 0.13,
+      "height_m": 9.2,
+      "segments": 12
+    },
+    {
+      "id": "p5",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        8.9,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        6.1,
+        0.14,
+        0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p6",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        3.2,
+        0.2
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        6,
+        0.14,
+        0.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p7",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        3.62,
+        0.2
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        5.6,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p8",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        4.32,
+        0.5061467458920719
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        5.38,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p9",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        5.02,
+        0.765685424949238
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        5.159999999999999,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p10",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        5.72,
+        0.9391036260090295
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        4.9399999999999995,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p11",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        6.42,
+        1.0
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        4.72,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p12",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        7.12,
+        0.9391036260090295
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        4.5,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p13",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        7.819999999999999,
+        0.7656854249492382
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        4.279999999999999,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p14",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        8.52,
+        0.5061467458920719
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        4.06,
+        0.77,
+        0.13
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p15",
+      "shape": "sphere",
+      "at_xyz": [
+        0,
+        9.8,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 1.2
+      },
+      "radius_m": 0.38,
+      "segments": 10
+    }
+  ]
+}

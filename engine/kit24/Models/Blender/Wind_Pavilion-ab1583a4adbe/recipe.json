@@ -1,0 +1,472 @@
+{
+  "name": "Wind Pavilion",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "box",
+      "at_xyz": [
+        -2.7,
+        2,
+        -2.7
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.39,
+        4,
+        0.39
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p1",
+      "shape": "box",
+      "at_xyz": [
+        -2.7,
+        0.5,
+        -2.7
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.67,
+        1,
+        0.67
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "box",
+      "at_xyz": [
+        -2.7,
+        3.8,
+        -2.7
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.8,
+        0.24,
+        0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "box",
+      "at_xyz": [
+        -2.7,
+        2,
+        2.7
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.39,
+        4,
+        0.39
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p4",
+      "shape": "box",
+      "at_xyz": [
+        -2.7,
+        0.5,
+        2.7
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.67,
+        1,
+        0.67
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p5",
+      "shape": "box",
+      "at_xyz": [
+        -2.7,
+        3.8,
+        2.7
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.8,
+        0.24,
+        0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p6",
+      "shape": "box",
+      "at_xyz": [
+        2.7,
+        2,
+        -2.7
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.39,
+        4,
+        0.39
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p7",
+      "shape": "box",
+      "at_xyz": [
+        2.7,
+        0.5,
+        -2.7
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.67,
+        1,
+        0.67
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p8",
+      "shape": "box",
+      "at_xyz": [
+        2.7,
+        3.8,
+        -2.7
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.8,
+        0.24,
+        0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p9",
+      "shape": "box",
+      "at_xyz": [
+        2.7,
+        2,
+        2.7
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.39,
+        4,
+        0.39
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p10",
+      "shape": "box",
+      "at_xyz": [
+        2.7,
+        0.5,
+        2.7
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.67,
+        1,
+        0.67
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p11",
+      "shape": "box",
+      "at_xyz": [
+        2.7,
+        3.8,
+        2.7
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.8,
+        0.24,
+        0.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p12",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        4.15,
+        0
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        8.6,
+        0.46,
+        8.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p13",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        4.48,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        7.3,
+        0.46,
+        7.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p14",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        4.8100000000000005,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        6.0,
+        0.46,
+        6.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p15",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        5.140000000000001,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        4.699999999999999,
+        0.46,
+        4.699999999999999
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p16",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        5.470000000000001,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        3.3999999999999995,
+        0.46,
+        3.3999999999999995
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p17",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        5.800000000000001,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        2.0999999999999996,
+        0.46,
+        2.0999999999999996
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p18",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        6.45,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 0.35,
+      "height_m": 1,
+      "segments": 12
+    },
+    {
+      "id": "p19",
+      "shape": "sphere",
+      "at_xyz": [
+        0,
+        3.5,
+        0
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 2
+      },
+      "radius_m": 0.59,
+      "segments": 10
+    }
+  ]
+}

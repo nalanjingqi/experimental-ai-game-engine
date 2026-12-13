@@ -1,0 +1,25 @@
+name: Source and MCP checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the project
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Check starter assets and bilingual tools
+        run: make test
+      - name: Test live MCP sessions in both languages
+        run: make mcp-check
+      - name: Check for unexpected changes to tracked files
+        run: git diff --exit-code

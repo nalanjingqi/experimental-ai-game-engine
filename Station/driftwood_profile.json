@@ -1,0 +1,15 @@
+{
+  "records": {
+    "timber": {
+      "fields": {
+        "DensityForBuoyancy": 0.6
+      }
+    },
+    "trunk": {
+      "fields": {
+        "WaterFlowScale": 1.0
+      }
+    }
+  },
+  "source": "Venus Engine starter defaults"
+}

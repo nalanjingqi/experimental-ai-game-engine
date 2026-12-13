@@ -1,0 +1,385 @@
+{
+  "name": "Wind Ring",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "torus",
+      "at_xyz": [
+        0,
+        4.5,
+        0
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 4.5,
+      "tube_m": 0.24,
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "segments": 36
+    },
+    {
+      "id": "p1",
+      "shape": "torus",
+      "at_xyz": [
+        0,
+        4.5,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 4.21,
+      "tube_m": 0.12,
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "segments": 36
+    },
+    {
+      "id": "p2",
+      "shape": "torus",
+      "at_xyz": [
+        0,
+        4.5,
+        0
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.6
+      },
+      "radius_m": 3.92,
+      "tube_m": 0.065,
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "segments": 36
+    },
+    {
+      "id": "p3",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        9.05,
+        0.0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        45,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p4",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        8.440415587219196,
+        2.2749999999999995
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        75,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p5",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        6.775,
+        3.9404155872191953
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        105,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p6",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        4.5,
+        4.55
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        135,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p7",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        2.225000000000001,
+        3.940415587219196
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        165,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p8",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        0.5595844127808038,
+        2.2749999999999995
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        195,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p9",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        -0.04999999999999982,
+        5.572142936120457e-16
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        225,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p10",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        0.5595844127808034,
+        -2.274999999999999
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p11",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        2.224999999999998,
+        -3.9404155872191944
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        285,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p12",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        4.499999999999999,
+        -4.55
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        315,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p13",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        6.775,
+        -3.9404155872191953
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        345,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p14",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        8.440415587219194,
+        -2.275000000000002
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "size_m": [
+        0.6,
+        0.54,
+        0.54
+      ],
+      "rotation_deg": [
+        375,
+        0,
+        0
+      ]
+    }
+  ]
+}

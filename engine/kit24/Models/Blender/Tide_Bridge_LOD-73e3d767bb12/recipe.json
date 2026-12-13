@@ -1,0 +1,353 @@
+{
+  "name": "Tide Bridge LOD",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "box",
+      "at_xyz": [
+        0,
+        -0.09,
+        0.0
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        4,
+        0.18,
+        7.68
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p1",
+      "shape": "box",
+      "at_xyz": [
+        -1.94,
+        -0.24,
+        0
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.24,
+        0.36,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "box",
+      "at_xyz": [
+        -1.94,
+        0.87,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.14,
+        0.14,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "box",
+      "at_xyz": [
+        -1.94,
+        0.34,
+        -3.84
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.22,
+        1.45,
+        0.22
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p4",
+      "shape": "box",
+      "at_xyz": [
+        -1.94,
+        1.08,
+        -3.84
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.26,
+        0.12,
+        0.26
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p5",
+      "shape": "sphere",
+      "at_xyz": [
+        -1.94,
+        1.27,
+        -3.84
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.7
+      },
+      "radius_m": 0.16,
+      "segments": 8
+    },
+    {
+      "id": "p6",
+      "shape": "box",
+      "at_xyz": [
+        -1.94,
+        0.34,
+        3.84
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.22,
+        1.45,
+        0.22
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p7",
+      "shape": "box",
+      "at_xyz": [
+        -1.94,
+        1.08,
+        3.84
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.26,
+        0.12,
+        0.26
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p8",
+      "shape": "box",
+      "at_xyz": [
+        1.94,
+        -0.24,
+        0
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.24,
+        0.36,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p9",
+      "shape": "box",
+      "at_xyz": [
+        1.94,
+        0.87,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.14,
+        0.14,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p10",
+      "shape": "box",
+      "at_xyz": [
+        1.94,
+        0.34,
+        -3.84
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.22,
+        1.45,
+        0.22
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p11",
+      "shape": "box",
+      "at_xyz": [
+        1.94,
+        1.08,
+        -3.84
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.26,
+        0.12,
+        0.26
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p12",
+      "shape": "sphere",
+      "at_xyz": [
+        1.94,
+        1.27,
+        -3.84
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.7
+      },
+      "radius_m": 0.16,
+      "segments": 8
+    },
+    {
+      "id": "p13",
+      "shape": "box",
+      "at_xyz": [
+        1.94,
+        0.34,
+        3.84
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.22,
+        1.45,
+        0.22
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p14",
+      "shape": "box",
+      "at_xyz": [
+        1.94,
+        1.08,
+        3.84
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.26,
+        0.12,
+        0.26
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

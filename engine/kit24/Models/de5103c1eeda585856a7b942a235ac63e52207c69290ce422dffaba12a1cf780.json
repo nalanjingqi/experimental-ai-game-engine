@@ -1,0 +1,31 @@
+{
+  "id": "model.de5103c1eeda585856a7b942a235ac63e52207c69290ce422dffaba12a1cf780",
+  "category": "model",
+  "file": "Models/de5103c1eeda585856a7b942a235ac63e52207c69290ce422dffaba12a1cf780.glb",
+  "sha256": "de5103c1eeda585856a7b942a235ac63e52207c69290ce422dffaba12a1cf780",
+  "name": "Mist Beacon",
+  "bytes": 136060,
+  "details": {
+    "bounds": [
+      [
+        -4.400000095367432,
+        0.0,
+        -4.400000095367432
+      ],
+      [
+        4.400000095367432,
+        26.320000043071634,
+        4.400000095367432
+      ]
+    ],
+    "triangles": 1956,
+    "vertices": 2573,
+    "meshes": 64,
+    "instances": 64,
+    "materials": 8,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

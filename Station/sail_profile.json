@@ -1,0 +1,21 @@
+{
+  "cloth": {
+    "Min": {
+      "X": -0.4,
+      "Y": 2.4,
+      "Z": -2.45
+    },
+    "Max": {
+      "X": 0.3,
+      "Y": 5.9,
+      "Z": 2.45
+    }
+  },
+  "wind": {
+    "WindAffectType": "RaftSail"
+  },
+  "joint": {
+    "EnableHingeAngleLimit": false
+  },
+  "source": "Venus Engine starter defaults"
+}

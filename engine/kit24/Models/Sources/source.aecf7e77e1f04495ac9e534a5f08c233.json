@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.aecf7e77e1f04495ac9e534a5f08c233",
+  "logical_id": "logical.c1353390f642408ebebf1d898817864d",
+  "name": "Wind Ring",
+  "kind": "generated",
+  "path": "Models/Blender/Wind_Ring-37216c223906/Wind_Ring.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.06f23ace03d3d3283efe4efd39f4242647ef70d3d22404975dd9327a7c6e0ff7",
+      "source_sha256": "9016ba13444da89e1fa30732968fbea301c46d106c48d66136dafa01bada3584",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Wind_Ring-37216c223906/recipe.json",
+  "recipe_sha256": "05caec13ca820c421aee7e04d248a8fd27ad7c2be0c4c3b1f547a113ef52f522",
+  "record_sha256": "9f55d9c1f0b93416304af6e0b28dfa796de54d96abf97ea7bb61003a5fe65cb3"
+}

@@ -1,0 +1,110 @@
+{
+  "name": "Ridge Pine",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        1.65,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 0.24,
+      "height_m": 3.3,
+      "segments": 12
+    },
+    {
+      "id": "p1",
+      "shape": "cone",
+      "at_xyz": [
+        0,
+        3.7,
+        0
+      ],
+      "material": {
+        "base_color": "#28624F",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.65,
+      "height_m": 3.43,
+      "segments": 7,
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "cone",
+      "at_xyz": [
+        0,
+        4.53,
+        0
+      ],
+      "material": {
+        "base_color": "#28624F",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.38,
+      "height_m": 3.21,
+      "segments": 7,
+      "rotation_deg": [
+        0,
+        17,
+        0
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "cone",
+      "at_xyz": [
+        0,
+        5.36,
+        0
+      ],
+      "material": {
+        "base_color": "#66A978",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.1099999999999999,
+      "height_m": 2.99,
+      "segments": 7,
+      "rotation_deg": [
+        0,
+        34,
+        0
+      ]
+    },
+    {
+      "id": "p4",
+      "shape": "cone",
+      "at_xyz": [
+        0,
+        6.1899999999999995,
+        0
+      ],
+      "material": {
+        "base_color": "#66A978",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 0.8399999999999999,
+      "height_m": 2.77,
+      "segments": 7,
+      "rotation_deg": [
+        0,
+        51,
+        0
+      ]
+    }
+  ]
+}

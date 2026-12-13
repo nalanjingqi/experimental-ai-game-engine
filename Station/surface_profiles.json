@@ -1,0 +1,38 @@
+{
+  "kinds": {
+    "bridge": "wood",
+    "rails": "wood",
+    "trail": "mud",
+    "path": "mud",
+    "terrain": "turf",
+    "rock": "stone",
+    "blank_ground": "ground"
+  },
+  "profiles": {
+    "wood": {
+      "dry_friction": 0.86,
+      "wet_friction": 0.3,
+      "wetness_source": "wood"
+    },
+    "mud": {
+      "dry_friction": 0.8,
+      "wet_friction": 0.44,
+      "wetness_source": "mud"
+    },
+    "turf": {
+      "dry_friction": 0.85,
+      "wet_friction": 0.67,
+      "wetness_source": "mud"
+    },
+    "stone": {
+      "dry_friction": 0.9,
+      "wet_friction": 0.52,
+      "wetness_source": "wood"
+    },
+    "ground": {
+      "dry_friction": 0.8,
+      "wet_friction": 0.8,
+      "wetness_source": "mud"
+    }
+  }
+}

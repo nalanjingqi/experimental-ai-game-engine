@@ -1,0 +1,12 @@
+{
+  "format": "venus.rig-index/1",
+  "rigs": [
+    {
+      "id": "rig.trailbot",
+      "file": "Rigs/PlayerRig.json",
+      "source": "Rigs/TrailBot.glb",
+      "source_sha256": "3dcb4df1c7f137f80afe68879656eae19d8f2324dbfbaf415a4e51a852990400",
+      "bones": 7
+    }
+  ]
+}

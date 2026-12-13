@@ -1,0 +1,82 @@
+{
+  "bridge_camera": {
+    "id": "camera.bridge",
+    "name": "Bridge",
+    "position": [
+      -1.68,
+      2.25,
+      2.8
+    ],
+    "target": [
+      5.3,
+      1.72,
+      -4.0
+    ],
+    "fov": 72.0
+  },
+  "station_camera": {
+    "id": "camera.bridge.station",
+    "name": "Bridge Station",
+    "position": [
+      -1.68,
+      2.25,
+      2.8
+    ],
+    "target": [
+      -0.5,
+      5.8,
+      -14.8
+    ],
+    "fov": 68.0
+  },
+  "waterline_camera": {
+    "id": "camera.bridge.waterline",
+    "name": "Bridge Waterline",
+    "position": [
+      -1.94,
+      2.85,
+      -0.35
+    ],
+    "target": [
+      2.33,
+      -0.15,
+      4.6
+    ],
+    "fov": 70.0
+  },
+  "raft_camera": {
+    "id": "camera.bridge.raft",
+    "name": "Bridge Raft",
+    "position": [
+      -2.22,
+      2.95,
+      2.1
+    ],
+    "target": [
+      4.1,
+      -0.06,
+      3.1
+    ],
+    "fov": 74.0
+  },
+  "sail_camera": {
+    "id": "camera.bridge.sail",
+    "name": "Bridge Sail",
+    "position": [
+      -2.22,
+      2.95,
+      2.1
+    ],
+    "target": [
+      4.6,
+      -0.06,
+      2.06
+    ],
+    "fov": 78.0
+  },
+  "water_defaults": {
+    "flow_speed_mps": 0.0,
+    "ripple_height_m": 0.0,
+    "ripple_wavelength_m": 1.25
+  }
+}

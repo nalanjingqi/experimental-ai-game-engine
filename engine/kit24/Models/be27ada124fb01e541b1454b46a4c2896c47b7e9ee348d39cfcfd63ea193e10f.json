@@ -1,0 +1,31 @@
+{
+  "id": "model.be27ada124fb01e541b1454b46a4c2896c47b7e9ee348d39cfcfd63ea193e10f",
+  "category": "model",
+  "file": "Models/be27ada124fb01e541b1454b46a4c2896c47b7e9ee348d39cfcfd63ea193e10f.glb",
+  "sha256": "be27ada124fb01e541b1454b46a4c2896c47b7e9ee348d39cfcfd63ea193e10f",
+  "name": "Amber Maple LOD",
+  "bytes": 21344,
+  "details": {
+    "bounds": [
+      [
+        -3.659999966621399,
+        0.0,
+        -2.75
+      ],
+      [
+        3.4499998092651367,
+        7.449999809265137,
+        2.75
+      ]
+    ],
+    "triangles": 212,
+    "vertices": 456,
+    "meshes": 6,
+    "instances": 6,
+    "materials": 4,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "model.d2a0b25ccd377f3745c22e04c2779bd6081cdcc7c1fa829094e147cfde57c136",
+  "category": "model",
+  "file": "Models/d2a0b25ccd377f3745c22e04c2779bd6081cdcc7c1fa829094e147cfde57c136.glb",
+  "sha256": "d2a0b25ccd377f3745c22e04c2779bd6081cdcc7c1fa829094e147cfde57c136",
+  "name": "Ridge Pine",
+  "bytes": 10948,
+  "details": {
+    "bounds": [
+      [
+        -1.690085760180625,
+        0.0,
+        -1.7130575421517473
+      ],
+      [
+        1.6501293837413098,
+        7.575000047683716,
+        1.5823661014795563
+      ]
+    ],
+    "triangles": 92,
+    "vertices": 184,
+    "meshes": 5,
+    "instances": 5,
+    "materials": 3,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

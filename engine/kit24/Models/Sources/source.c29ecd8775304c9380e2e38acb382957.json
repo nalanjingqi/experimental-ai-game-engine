@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.c29ecd8775304c9380e2e38acb382957",
+  "logical_id": "logical.0677084b14544f72be4dc2910ca1c262",
+  "name": "Amber Maple LOD",
+  "kind": "generated",
+  "path": "Models/Blender/Amber_Maple_LOD-baa52ec2ea13/Amber_Maple_LOD.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.be27ada124fb01e541b1454b46a4c2896c47b7e9ee348d39cfcfd63ea193e10f",
+      "source_sha256": "3ae706b48db97b308c225641009286fed696e20b905d29319f6a01aa3d83c070",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Amber_Maple_LOD-baa52ec2ea13/recipe.json",
+  "recipe_sha256": "4dc010470db49f055277b53572e34fd5ebb27fe8a7fed71ebd4520138f270a7c",
+  "record_sha256": "047f5d9da010ee543d91a3ad3a3ca5ce73d2320c68c9f4076942070653a02922"
+}

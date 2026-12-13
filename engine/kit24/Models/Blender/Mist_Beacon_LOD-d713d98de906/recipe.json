@@ -1,0 +1,227 @@
+{
+  "name": "Mist Beacon LOD",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "lathe",
+      "at_xyz": [
+        0,
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "profile_m": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2.25,
+          13
+        ],
+        [
+          3.6,
+          14
+        ],
+        [
+          3.6,
+          14.8
+        ],
+        [
+          2.15,
+          15
+        ]
+      ],
+      "segments": 12
+    },
+    {
+      "id": "p1",
+      "shape": "lathe",
+      "at_xyz": [
+        0,
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "profile_m": [
+        [
+          3,
+          2.05
+        ],
+        [
+          2.28,
+          13.05
+        ],
+        [
+          2.44,
+          13.32
+        ]
+      ],
+      "segments": 12
+    },
+    {
+      "id": "p2",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        1.4,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 3.8,
+      "height_m": 0.36,
+      "segments": 12
+    },
+    {
+      "id": "p3",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        14.7,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 3.7,
+      "height_m": 0.23,
+      "segments": 12
+    },
+    {
+      "id": "p4",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        16.9,
+        0
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 2.4
+      },
+      "radius_m": 1.3,
+      "height_m": 3.7,
+      "segments": 12
+    },
+    {
+      "id": "p5",
+      "shape": "lathe",
+      "at_xyz": [
+        0,
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "profile_m": [
+        [
+          4.4,
+          19
+        ],
+        [
+          3.8,
+          19.35
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          0.45,
+          22
+        ],
+        [
+          0.18,
+          24
+        ]
+      ],
+      "segments": 12
+    },
+    {
+      "id": "p6",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        19.0,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 4.32,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p7",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        23.9,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 0.27,
+      "height_m": 0.8,
+      "segments": 12
+    },
+    {
+      "id": "p8",
+      "shape": "torus",
+      "at_xyz": [
+        0,
+        25,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "radius_m": 1.2,
+      "tube_m": 0.12,
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "segments": 28
+    }
+  ]
+}

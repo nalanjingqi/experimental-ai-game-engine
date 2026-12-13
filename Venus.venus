@@ -1,0 +1,6 @@
+{
+  "format": "venus.workspace/1",
+  "name": "Windmill Station",
+  "scene": "Station/station.json",
+  "library": "ArtLibrary"
+}

@@ -1,0 +1,1255 @@
+{
+  "schema_version": 1,
+  "id": "windmill_station",
+  "name": "Windmill Station",
+  "revision": 0,
+  "seed": 7241,
+  "spawn": [
+    -3.05,
+    10.8
+  ],
+  "cameras": [
+    {
+      "id": "camera.spawn",
+      "name": "Spawn",
+      "position": [
+        2.6,
+        5.6,
+        20.5
+      ],
+      "target": [
+        -0.4,
+        3.1,
+        -7.0
+      ],
+      "fov": 49.0
+    },
+    {
+      "id": "camera.overlook",
+      "name": "Overlook",
+      "position": [
+        18,
+        15.0,
+        19
+      ],
+      "target": [
+        0.0,
+        2.3,
+        -5.5
+      ],
+      "fov": 48.0
+    },
+    {
+      "id": "camera.tower",
+      "name": "Tower",
+      "position": [
+        -2.3,
+        4.9,
+        -1.6
+      ],
+      "target": [
+        3.9,
+        7.6,
+        -16.6
+      ],
+      "fov": 47.0
+    }
+  ],
+  "entities": [
+    {
+      "id": "terrain.banks",
+      "name": "Terrain Banks",
+      "kind": "terrain",
+      "tags": [
+        "terrain",
+        "walkable"
+      ],
+      "pick_code": 419,
+      "at": [
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#759753",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "water.creek",
+      "name": "Water Creek",
+      "kind": "water",
+      "tags": [
+        "water",
+        "creek"
+      ],
+      "pick_code": 932,
+      "at": [
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#368C94",
+        "roughness": 0.88
+      },
+      "water": {
+        "flow_speed_mps": 0.85,
+        "ripple_height_m": 0.045,
+        "ripple_wavelength_m": 1.35
+      }
+    },
+    {
+      "id": "trail.approach",
+      "name": "Trail Approach",
+      "kind": "trail",
+      "tags": [
+        "path",
+        "walkable"
+      ],
+      "pick_code": 2126,
+      "at": [
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#D5BA86",
+        "roughness": 0.88
+      },
+      "paths": [
+        [
+          [
+            -4,
+            20
+          ],
+          [
+            -3.5,
+            15
+          ],
+          [
+            -2.6,
+            9
+          ],
+          [
+            -2.35,
+            4.6
+          ]
+        ],
+        [
+          [
+            -2.35,
+            -4.5
+          ],
+          [
+            -1.9,
+            -7
+          ],
+          [
+            0.2,
+            -9.5
+          ],
+          [
+            3.4,
+            -11.5
+          ],
+          [
+            4,
+            -14.4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "bridge.deck",
+      "name": "Bridge Deck",
+      "kind": "bridge",
+      "tags": [
+        "bridge",
+        "crossing",
+        "walkable"
+      ],
+      "pick_code": 1021,
+      "at": [
+        -2.35,
+        0
+      ],
+      "material": {
+        "base_color": "#AE845C",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "bridge.rails",
+      "name": "Bridge Rails",
+      "kind": "rails",
+      "tags": [
+        "bridge",
+        "timber"
+      ],
+      "pick_code": 727,
+      "at": [
+        -2.35,
+        0
+      ],
+      "material": {
+        "base_color": "#A27C55",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "tower.body",
+      "name": "Tower Body",
+      "kind": "tower",
+      "tags": [
+        "landmark",
+        "station",
+        "stone"
+      ],
+      "pick_code": 2007,
+      "at": [
+        3.9,
+        -16.6
+      ],
+      "material": {
+        "base_color": "#DECCAA",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "tower.roof",
+      "name": "Tower Roof",
+      "kind": "tower_roof",
+      "tags": [
+        "landmark",
+        "roof",
+        "editable"
+      ],
+      "pick_code": 3109,
+      "at": [
+        3.9,
+        -16.6
+      ],
+      "material": {
+        "base_color": "#AD5037",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "tower.sails",
+      "name": "Tower Sails",
+      "kind": "sails",
+      "tags": [
+        "landmark",
+        "sails",
+        "timber"
+      ],
+      "pick_code": 911,
+      "at": [
+        3.9,
+        -16.6
+      ],
+      "material": {
+        "base_color": "#F1DEB2",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "tower.pennant",
+      "name": "Tower Pennant",
+      "kind": "pennant",
+      "tags": [
+        "landmark",
+        "flag"
+      ],
+      "pick_code": 2546,
+      "at": [
+        3.9,
+        -16.6
+      ],
+      "material": {
+        "base_color": "#CC5138",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "station.cabin",
+      "name": "Station Cabin",
+      "kind": "cabin",
+      "tags": [
+        "station",
+        "shelter"
+      ],
+      "pick_code": 3964,
+      "at": [
+        -3.5,
+        -11.6
+      ],
+      "material": {
+        "base_color": "#E3CDA4",
+        "roughness": 0.88
+      },
+      "yaw": -12
+    },
+    {
+      "id": "station.lamp",
+      "name": "Station Lamp",
+      "kind": "lamp",
+      "tags": [
+        "station",
+        "interactive",
+        "light"
+      ],
+      "pick_code": 3889,
+      "at": [
+        4,
+        -13.5
+      ],
+      "material": {
+        "base_color": "#D9A357",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "station.switch",
+      "name": "Station Switch",
+      "kind": "lever",
+      "tags": [
+        "station",
+        "interactive"
+      ],
+      "pick_code": 970,
+      "at": [
+        3.05,
+        -13.5
+      ],
+      "material": {
+        "base_color": "#C18A55",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "trail.sign",
+      "name": "Trail Sign",
+      "kind": "sign",
+      "tags": [
+        "path",
+        "sign"
+      ],
+      "pick_code": 1171,
+      "at": [
+        -4.5,
+        5.6
+      ],
+      "material": {
+        "base_color": "#B69368",
+        "roughness": 0.88
+      },
+      "yaw": -18
+    },
+    {
+      "id": "trail.marker",
+      "name": "Trail Marker",
+      "kind": "marker",
+      "tags": [
+        "path",
+        "stone"
+      ],
+      "pick_code": 2274,
+      "at": [
+        0.6,
+        -8
+      ],
+      "material": {
+        "base_color": "#CEC6AE",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "ridge.near",
+      "name": "Ridge Near",
+      "kind": "ridge",
+      "tags": [
+        "background",
+        "mountain"
+      ],
+      "pick_code": 1723,
+      "at": [
+        0,
+        -39
+      ],
+      "material": {
+        "base_color": "#508973",
+        "roughness": 0.88
+      },
+      "span": 165.0,
+      "heights": [
+        6,
+        9,
+        7,
+        12,
+        9,
+        4,
+        5,
+        3,
+        8,
+        10,
+        6,
+        9,
+        7
+      ]
+    },
+    {
+      "id": "ridge.far",
+      "name": "Ridge Far",
+      "kind": "ridge",
+      "tags": [
+        "background",
+        "mountain"
+      ],
+      "pick_code": 2241,
+      "at": [
+        0,
+        -59
+      ],
+      "material": {
+        "base_color": "#61859B",
+        "roughness": 0.88
+      },
+      "span": 231.0,
+      "heights": [
+        11,
+        16,
+        12,
+        19,
+        14,
+        10,
+        12,
+        8,
+        14,
+        17,
+        12,
+        16,
+        11
+      ]
+    },
+    {
+      "id": "ridge.horizon",
+      "name": "Ridge Horizon",
+      "kind": "ridge",
+      "tags": [
+        "background",
+        "mountain"
+      ],
+      "pick_code": 1660,
+      "at": [
+        0,
+        -82
+      ],
+      "material": {
+        "base_color": "#7B90AC",
+        "roughness": 0.88
+      },
+      "span": 313.5,
+      "heights": [
+        13,
+        21,
+        17,
+        26,
+        19,
+        16,
+        20,
+        15,
+        19,
+        24,
+        17,
+        21,
+        15
+      ]
+    },
+    {
+      "id": "tree.01",
+      "name": "Tree 01",
+      "kind": "broadleaf",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 678,
+      "at": [
+        -10.0,
+        7.5
+      ],
+      "material": {
+        "base_color": "#63945F",
+        "roughness": 0.88
+      },
+      "height": 4.6,
+      "yaw": 41
+    },
+    {
+      "id": "tree.02",
+      "name": "Tree 02",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 2195,
+      "at": [
+        -8.5,
+        4.15
+      ],
+      "material": {
+        "base_color": "#578A5E",
+        "roughness": 0.88
+      },
+      "height": 3.3,
+      "yaw": 82
+    },
+    {
+      "id": "tree.03",
+      "name": "Tree 03",
+      "kind": "broadleaf",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1775,
+      "at": [
+        8.8,
+        5.1
+      ],
+      "material": {
+        "base_color": "#75994F",
+        "roughness": 0.88
+      },
+      "height": 4.2,
+      "yaw": 123
+    },
+    {
+      "id": "tree.04",
+      "name": "Tree 04",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 3842,
+      "at": [
+        11.4,
+        7.2
+      ],
+      "material": {
+        "base_color": "#568B68",
+        "roughness": 0.88
+      },
+      "height": 3.7,
+      "yaw": 164
+    },
+    {
+      "id": "tree.05",
+      "name": "Tree 05",
+      "kind": "broadleaf",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1306,
+      "at": [
+        -8.9,
+        -7
+      ],
+      "material": {
+        "base_color": "#63905F",
+        "roughness": 0.88
+      },
+      "height": 4.0,
+      "yaw": 205
+    },
+    {
+      "id": "tree.06",
+      "name": "Tree 06",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 2171,
+      "at": [
+        -12.7,
+        -10.7
+      ],
+      "material": {
+        "base_color": "#578A5E",
+        "roughness": 0.88
+      },
+      "height": 4.6,
+      "yaw": 246
+    },
+    {
+      "id": "tree.07",
+      "name": "Tree 07",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 4068,
+      "at": [
+        -11,
+        -15.2
+      ],
+      "material": {
+        "base_color": "#55836A",
+        "roughness": 0.88
+      },
+      "height": 4.8,
+      "yaw": 287
+    },
+    {
+      "id": "tree.08",
+      "name": "Tree 08",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1317,
+      "at": [
+        9.1,
+        -9.4
+      ],
+      "material": {
+        "base_color": "#568B68",
+        "roughness": 0.88
+      },
+      "height": 3.8,
+      "yaw": 328
+    },
+    {
+      "id": "tree.09",
+      "name": "Tree 09",
+      "kind": "broadleaf",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 581,
+      "at": [
+        11.8,
+        -14.9
+      ],
+      "material": {
+        "base_color": "#75994F",
+        "roughness": 0.88
+      },
+      "height": 4.7,
+      "yaw": 9
+    },
+    {
+      "id": "tree.10",
+      "name": "Tree 10",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1348,
+      "at": [
+        13.5,
+        -18.0
+      ],
+      "material": {
+        "base_color": "#578A5E",
+        "roughness": 0.88
+      },
+      "height": 4.3,
+      "yaw": 50
+    },
+    {
+      "id": "tree.11",
+      "name": "Tree 11",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1836,
+      "at": [
+        -5.6,
+        -19.5
+      ],
+      "material": {
+        "base_color": "#55836A",
+        "roughness": 0.88
+      },
+      "height": 4.2,
+      "yaw": 91
+    },
+    {
+      "id": "tree.12",
+      "name": "Tree 12",
+      "kind": "broadleaf",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 250,
+      "at": [
+        -8.3,
+        -21.8
+      ],
+      "material": {
+        "base_color": "#75994F",
+        "roughness": 0.88
+      },
+      "height": 4.9,
+      "yaw": 132
+    },
+    {
+      "id": "tree.13",
+      "name": "Tree 13",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1042,
+      "at": [
+        0,
+        -23.4
+      ],
+      "material": {
+        "base_color": "#467D64",
+        "roughness": 0.88
+      },
+      "height": 3.3,
+      "yaw": 173
+    },
+    {
+      "id": "tree.14",
+      "name": "Tree 14",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1858,
+      "at": [
+        6.8,
+        -25.6
+      ],
+      "material": {
+        "base_color": "#578A5E",
+        "roughness": 0.88
+      },
+      "height": 4.4,
+      "yaw": 214
+    },
+    {
+      "id": "tree.15",
+      "name": "Tree 15",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 1114,
+      "at": [
+        15.6,
+        -26
+      ],
+      "material": {
+        "base_color": "#55836A",
+        "roughness": 0.88
+      },
+      "height": 5.0,
+      "yaw": 255
+    },
+    {
+      "id": "tree.16",
+      "name": "Tree 16",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 855,
+      "at": [
+        -16.6,
+        -4
+      ],
+      "material": {
+        "base_color": "#568B68",
+        "roughness": 0.88
+      },
+      "height": 4.0,
+      "yaw": 296
+    },
+    {
+      "id": "tree.17",
+      "name": "Tree 17",
+      "kind": "pine",
+      "tags": [
+        "tree",
+        "vegetation"
+      ],
+      "pick_code": 3316,
+      "at": [
+        17,
+        1.5
+      ],
+      "material": {
+        "base_color": "#467D64",
+        "roughness": 0.88
+      },
+      "height": 4.9,
+      "yaw": 337
+    },
+    {
+      "id": "rock.01",
+      "name": "Rock 01",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 3138,
+      "at": [
+        -4.8,
+        3.3
+      ],
+      "material": {
+        "base_color": "#ADB0A2",
+        "roughness": 0.88
+      },
+      "size": 1.0,
+      "yaw": 31
+    },
+    {
+      "id": "rock.02",
+      "name": "Rock 02",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 959,
+      "at": [
+        3.9,
+        2.4
+      ],
+      "material": {
+        "base_color": "#B9B7A5",
+        "roughness": 0.88
+      },
+      "size": 0.85,
+      "yaw": 62,
+      "offset_m": [
+        0.0,
+        0.43,
+        -1.5
+      ]
+    },
+    {
+      "id": "rock.03",
+      "name": "Rock 03",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 721,
+      "at": [
+        5.3,
+        2.8
+      ],
+      "material": {
+        "base_color": "#A8A99A",
+        "roughness": 0.88
+      },
+      "size": 0.72,
+      "yaw": 93
+    },
+    {
+      "id": "rock.04",
+      "name": "Rock 04",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 3218,
+      "at": [
+        -7.3,
+        -2.6
+      ],
+      "material": {
+        "base_color": "#ADB0A2",
+        "roughness": 0.88
+      },
+      "size": 1.25,
+      "yaw": 124
+    },
+    {
+      "id": "rock.05",
+      "name": "Rock 05",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 803,
+      "at": [
+        -10.1,
+        -3.2
+      ],
+      "material": {
+        "base_color": "#B9B7A5",
+        "roughness": 0.88
+      },
+      "size": 0.8,
+      "yaw": 155
+    },
+    {
+      "id": "rock.06",
+      "name": "Rock 06",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 251,
+      "at": [
+        7.6,
+        -3.1
+      ],
+      "material": {
+        "base_color": "#A8A99A",
+        "roughness": 0.88
+      },
+      "size": 1.1,
+      "yaw": 186
+    },
+    {
+      "id": "rock.07",
+      "name": "Rock 07",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 2666,
+      "at": [
+        -5.4,
+        9.1
+      ],
+      "material": {
+        "base_color": "#ADB0A2",
+        "roughness": 0.88
+      },
+      "size": 0.9,
+      "yaw": 217
+    },
+    {
+      "id": "rock.08",
+      "name": "Rock 08",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 1446,
+      "at": [
+        9,
+        -11.2
+      ],
+      "material": {
+        "base_color": "#B9B7A5",
+        "roughness": 0.88
+      },
+      "size": 1.0,
+      "yaw": 248
+    },
+    {
+      "id": "rock.09",
+      "name": "Rock 09",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 2307,
+      "at": [
+        -7.9,
+        -10
+      ],
+      "material": {
+        "base_color": "#A8A99A",
+        "roughness": 0.88
+      },
+      "size": 1.0,
+      "yaw": 279
+    },
+    {
+      "id": "rock.10",
+      "name": "Rock 10",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 1330,
+      "at": [
+        1.4,
+        -19.8
+      ],
+      "material": {
+        "base_color": "#ADB0A2",
+        "roughness": 0.88
+      },
+      "size": 1.2,
+      "yaw": 310
+    },
+    {
+      "id": "rock.11",
+      "name": "Rock 11",
+      "kind": "rock",
+      "tags": [
+        "rock",
+        "geology"
+      ],
+      "pick_code": 2248,
+      "at": [
+        -16.3,
+        5.2
+      ],
+      "material": {
+        "base_color": "#B9B7A5",
+        "roughness": 0.88
+      },
+      "size": 1.5,
+      "yaw": 341
+    },
+    {
+      "id": "grass.01",
+      "name": "Grass 01",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 2088,
+      "at": [
+        -6.1,
+        5.6
+      ],
+      "material": {
+        "base_color": "#719B58",
+        "roughness": 0.88
+      },
+      "yaw": 29
+    },
+    {
+      "id": "grass.02",
+      "name": "Grass 02",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 657,
+      "at": [
+        2.5,
+        4.4
+      ],
+      "material": {
+        "base_color": "#7C9A50",
+        "roughness": 0.88
+      },
+      "yaw": 58
+    },
+    {
+      "id": "grass.03",
+      "name": "Grass 03",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 2385,
+      "at": [
+        -7,
+        -4.3
+      ],
+      "material": {
+        "base_color": "#648E53",
+        "roughness": 0.88
+      },
+      "yaw": 87
+    },
+    {
+      "id": "grass.04",
+      "name": "Grass 04",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 3050,
+      "at": [
+        7.3,
+        -4.8
+      ],
+      "material": {
+        "base_color": "#6D9450",
+        "roughness": 0.88
+      },
+      "yaw": 116
+    },
+    {
+      "id": "grass.05",
+      "name": "Grass 05",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 430,
+      "at": [
+        4.4,
+        8.9
+      ],
+      "material": {
+        "base_color": "#719B58",
+        "roughness": 0.88
+      },
+      "yaw": 145
+    },
+    {
+      "id": "grass.06",
+      "name": "Grass 06",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 1701,
+      "at": [
+        -5,
+        -7.1
+      ],
+      "material": {
+        "base_color": "#7C9A50",
+        "roughness": 0.88
+      },
+      "yaw": 174
+    },
+    {
+      "id": "grass.07",
+      "name": "Grass 07",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 2211,
+      "at": [
+        9.5,
+        -8.1
+      ],
+      "material": {
+        "base_color": "#648E53",
+        "roughness": 0.88
+      },
+      "yaw": 203
+    },
+    {
+      "id": "grass.08",
+      "name": "Grass 08",
+      "kind": "grass",
+      "tags": [
+        "vegetation",
+        "grass"
+      ],
+      "pick_code": 1892,
+      "at": [
+        -8.7,
+        10
+      ],
+      "material": {
+        "base_color": "#6D9450",
+        "roughness": 0.88
+      },
+      "yaw": 232
+    },
+    {
+      "id": "actor.traveler",
+      "name": "Actor Traveler",
+      "kind": "traveler",
+      "tags": [
+        "actor",
+        "player"
+      ],
+      "pick_code": 3684,
+      "at": [
+        -3.05,
+        10.8
+      ],
+      "material": {
+        "base_color": "#428D85",
+        "roughness": 0.88
+      }
+    },
+    {
+      "id": "cargo.trail_crate",
+      "kind": "crate",
+      "name": "Cargo Trail Crate",
+      "at": [
+        -2.9,
+        14.35
+      ],
+      "pick_code": 1,
+      "tags": [
+        "cargo",
+        "pushable"
+      ],
+      "material": {
+        "base_color": "#B68B55",
+        "roughness": 0.82
+      }
+    },
+    {
+      "id": "cargo.freight_heavy",
+      "kind": "crate",
+      "name": "Cargo Freight Heavy",
+      "at": [
+        -5.04,
+        -7.62
+      ],
+      "pick_code": 2,
+      "tags": [
+        "cargo",
+        "pushable"
+      ],
+      "material": {
+        "base_color": "#B68B55",
+        "roughness": 0.82
+      },
+      "physics": {
+        "mass_kg": 38.0
+      },
+      "offset_m": [
+        0.0,
+        -0.12,
+        1.0
+      ]
+    }
+  ],
+  "history": [],
+  "environment": {
+    "wind_direction_deg": 75.0,
+    "wind_speed_mps": 5.0,
+    "weather": "rain",
+    "rain_intensity": 0.85,
+    "rain_transition_s": 6.0
+  }
+}

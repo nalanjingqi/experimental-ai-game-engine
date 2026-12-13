@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.1763474595404e01a1a5edd1d7cc68fb",
+  "logical_id": "logical.277d4a06ff0843b5819082f53458596f",
+  "name": "Wind Pavilion",
+  "kind": "generated",
+  "path": "Models/Blender/Wind_Pavilion-ab1583a4adbe/Wind_Pavilion.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.2137fc2071e5b7b3342eb187bf5ba2db4401108658f2cf93243c3950fc5ba53f",
+      "source_sha256": "5059f3f15fa9c9a4ab1fa0a42fb17736b757440f40ce25d5558e8da9ba357b57",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Wind_Pavilion-ab1583a4adbe/recipe.json",
+  "recipe_sha256": "3821ccb1aa07afe7926318c6adc2a07c8789384403a1016a2b66069154e2e010",
+  "record_sha256": "a7fdee49fc6e5928ee0da6a32806d8dd75919f8d5b0d4f63f8ab50badde440f8"
+}

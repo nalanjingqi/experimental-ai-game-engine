@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.c3b1ce84662e4212a76af04dfa80e72a",
+  "logical_id": "logical.b80a55a72ad44fcd8608518bf4af1b6c",
+  "name": "Ridge Pine LOD",
+  "kind": "generated",
+  "path": "Models/Blender/Ridge_Pine_LOD-3fef69204485/Ridge_Pine_LOD.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.559955ab0b3700c01aa419c3004ae39a4ac837ca294dcfe1dda95a2ef3d55930",
+      "source_sha256": "ef03609de38f2bd33a50f2b83851801935f732e077dcbc70523394fdfa7885ca",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Ridge_Pine_LOD-3fef69204485/recipe.json",
+  "recipe_sha256": "a3cf0acc876a836c98fd205ccfbc1b3388f3c88d61927b4d00c7af4ec22b9b87",
+  "record_sha256": "0f603784678fe69d5fb76383b54f2ccdcb12135baa77a184f46eec42584681de"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "model.4c2ddcca85cde2db556d549a785635acd6be8325bcf5066bb114390a9c017cc4",
+  "category": "model",
+  "file": "Models/4c2ddcca85cde2db556d549a785635acd6be8325bcf5066bb114390a9c017cc4.glb",
+  "sha256": "4c2ddcca85cde2db556d549a785635acd6be8325bcf5066bb114390a9c017cc4",
+  "name": "Tide Bridge",
+  "bytes": 74364,
+  "details": {
+    "bounds": [
+      [
+        -2.1000000536441803,
+        -0.42000000178813934,
+        -4.0
+      ],
+      [
+        2.1000000536441803,
+        1.429999977350235,
+        4.0
+      ]
+    ],
+    "triangles": 768,
+    "vertices": 1218,
+    "meshes": 46,
+    "instances": 46,
+    "materials": 6,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "name": "Amber Maple",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        1.85,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 0.32,
+      "height_m": 3.7,
+      "segments": 12
+    },
+    {
+      "id": "p1",
+      "shape": "box",
+      "at_xyz": [
+        -0.8,
+        3.23,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.29,
+        2.8,
+        0.32
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        42
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "box",
+      "at_xyz": [
+        0.8,
+        3.23,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.29,
+        2.8,
+        0.32
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -42
+      ]
+    },
+    {
+      "id": "p3",
+      "shape": "sphere",
+      "at_xyz": [
+        0,
+        4.7,
+        0
+      ],
+      "material": {
+        "base_color": "#28624F",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 2.75,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p4",
+      "shape": "sphere",
+      "at_xyz": [
+        -1.76,
+        4.28,
+        -0.4
+      ],
+      "material": {
+        "base_color": "#66A978",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.9,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p5",
+      "shape": "sphere",
+      "at_xyz": [
+        1.9,
+        4.5,
+        0.55
+      ],
+      "material": {
+        "base_color": "#D19937",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.55,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p6",
+      "shape": "sphere",
+      "at_xyz": [
+        0.6,
+        5.54,
+        -1.23
+      ],
+      "material": {
+        "base_color": "#72A262",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.82,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p7",
+      "shape": "sphere",
+      "at_xyz": [
+        -0.4,
+        5.9,
+        0.8
+      ],
+      "material": {
+        "base_color": "#AACA68",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.95,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p8",
+      "shape": "sphere",
+      "at_xyz": [
+        -1.1,
+        5,
+        2
+      ],
+      "material": {
+        "base_color": "#57936A",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.18,
+      "segments": 8,
+      "smooth": false
+    },
+    {
+      "id": "p9",
+      "shape": "sphere",
+      "at_xyz": [
+        2.25,
+        5.67,
+        -0.12
+      ],
+      "material": {
+        "base_color": "#F3BE53",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "radius_m": 1.14,
+      "segments": 8,
+      "smooth": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "model.efc9055c7767be04e8d2f02890da0794ccddf9a8fa09700bd2066adabb82b497",
+  "category": "model",
+  "file": "Models/efc9055c7767be04e8d2f02890da0794ccddf9a8fa09700bd2066adabb82b497.glb",
+  "sha256": "efc9055c7767be04e8d2f02890da0794ccddf9a8fa09700bd2066adabb82b497",
+  "name": "Skiff",
+  "bytes": 29136,
+  "details": {
+    "bounds": [
+      [
+        -3.049999952316284,
+        0.09000001847743988,
+        -4.949999809265137
+      ],
+      [
+        3.049999952316284,
+        10.199999809265137,
+        4.949999809265137
+      ]
+    ],
+    "triangles": 292,
+    "vertices": 472,
+    "meshes": 16,
+    "instances": 16,
+    "materials": 6,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "model.559955ab0b3700c01aa419c3004ae39a4ac837ca294dcfe1dda95a2ef3d55930",
+  "category": "model",
+  "file": "Models/559955ab0b3700c01aa419c3004ae39a4ac837ca294dcfe1dda95a2ef3d55930.glb",
+  "sha256": "559955ab0b3700c01aa419c3004ae39a4ac837ca294dcfe1dda95a2ef3d55930",
+  "name": "Ridge Pine LOD",
+  "bytes": 5820,
+  "details": {
+    "bounds": [
+      [
+        -1.6086310148239136,
+        0.0,
+        -1.649999976158142
+      ],
+      [
+        1.6086310148239136,
+        6.1000001430511475,
+        1.4865986108779907
+      ]
+    ],
+    "triangles": 56,
+    "vertices": 100,
+    "meshes": 2,
+    "instances": 2,
+    "materials": 2,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

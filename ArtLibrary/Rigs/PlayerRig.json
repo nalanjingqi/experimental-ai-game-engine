@@ -1,0 +1,150 @@
+{
+  "id": "rig.trailbot",
+  "source": "Rigs/TrailBot.glb",
+  "source_sha256": "3dcb4df1c7f137f80afe68879656eae19d8f2324dbfbaf415a4e51a852990400",
+  "bones": [
+    {
+      "name": "Root",
+      "parent": -1,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Spine_1",
+      "parent": 0,
+      "translation": [
+        0,
+        0.89,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": 1,
+      "translation": [
+        0,
+        0.58,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Arm_L",
+      "parent": 1,
+      "translation": [
+        -0.34,
+        0.43,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Leg_L",
+      "parent": 0,
+      "translation": [
+        -0.14,
+        0.89,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Arm_R",
+      "parent": 1,
+      "translation": [
+        0.34,
+        0.43,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Leg_R",
+      "parent": 0,
+      "translation": [
+        0.14,
+        0.89,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "coordinate_system": "Y up",
+  "length_unit": "m",
+  "quaternion_order": "xyzw"
+}

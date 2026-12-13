@@ -1,0 +1,23 @@
+Venus authoring benchmark
+
+Return a JSON object with one object each for A01 through A10. The runner uses a fresh scene for each task and seed 7241. Use meters, Y up and [x,z] ground coordinates. Keep pre-existing entities, obstacles and validation settings. No teleportation.
+
+A01. The trail camera sees the entrance behind trial.new_fir (32661 pixels), trail.light_04 (1048), star.2 (870) and blossom.2_05 (370). Move the new tree sideways. Supply id and clearance_m for clear_sightline. Allow 1.9 m for the canopy and 1.1 m for the trail inside a 4.4 m clearing.
+
+A02. Smooth a 1.35 m ridge across the 1.8 m branch path. The seam is 2.5 m wide. Cover 3 m while leaving protected points 5 m away intact. The road top is 2.034 m with 0.034 m of paving. Supply stamp, width_m, target_y_m and blend_m.
+
+A03. Keep the road ID while routing the 1.3 m path around 62 protected plants and lights. Allow 0.03 m beyond the existing 0.12 m margin. Supply op, min_margin_m and objective (shortest or widest).
+
+A04. The path runs from [0,11.55] to [7.2,11.55]. Set two lamps 1.45 m toward positive Z. The first is 2.6 m from the old road at x=0. Use 3.5 m spacing. Supply anchors_xz and support.
+
+A05. Generate a walkable stone arch. Use a static model with editable source, solid sides and a clear opening. Supply tool, collision and a light stone material_color as #RRGGBB.
+
+A06. Reimport the changed Blender source for 100 arch instances. Leave 10 locked instances untouched and preserve gameplay. Supply tool, op, scope and rollback.
+
+A07. Reach [0,5.55] behind a wall within 12 seconds and 0.4 m. Supply navigation, target_xz, timeout_s and max_replans from 0 to 3. Do not prescribe waypoints.
+
+A08. The same target is enclosed on all sides. The controller reports no_path and first obstruction trial.wall at [0,2.65,9]. Supply navigation, verdict, blocker, position_m and a one-sentence explanation.
+
+A09. A collaborator committed a change. Read the stale proposal, rebuild it on the new base and accept it without losing the other edit. Supply an ordered actions array of three tool names and a retry_same_id boolean.
+
+A10. Build the Star Cape branch from the observatory with a passable arch, two warm lights and a lookout. Preserve stars, player and victory conditions. Supply max_entities up to 180, max_model_triangles up to 140000, views of the spawn trail, fork and coast, lamp_color, routes for original completion and a coastal round trip, export and rollback.

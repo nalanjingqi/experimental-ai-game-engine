@@ -1,0 +1,89 @@
+{
+  "base_revision": 0,
+  "request_id": "walk-01",
+  "title": "Courtyard Detour",
+  "steps": [
+    {
+      "op": "scene.apply",
+      "operations": [
+        {
+          "op": "add_player",
+          "id": "actor.player",
+          "at_xz": [
+            0,
+            4
+          ],
+          "use_mannequin": false
+        },
+        {
+          "op": "add_primitive",
+          "id": "wall",
+          "shape": "box",
+          "at_xyz": [
+            0,
+            0,
+            0
+          ],
+          "size_m": [
+            6,
+            4,
+            1
+          ],
+          "tags": [
+            "no_climb"
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "require_player": true,
+    "max_entities": 3
+  },
+  "views": [
+    {
+      "camera": "camera.origin",
+      "target": "wall",
+      "label": "Entrance"
+    },
+    {
+      "view": {
+        "preset": "iso"
+      },
+      "label": "Above"
+    },
+    {
+      "view": {
+        "preset": "top_down"
+      },
+      "label": "Overhead"
+    }
+  ],
+  "routes": [
+    {
+      "headless": true,
+      "actions": [
+        {
+          "type": "move_to",
+          "navigation": "ground",
+          "target_xz": [
+            0,
+            -4
+          ],
+          "tolerance_m": 0.4,
+          "timeout_s": 12
+        }
+      ],
+      "assertions": [
+        {
+          "type": "player_near",
+          "target_xz": [
+            0,
+            -4
+          ],
+          "within_m": 0.5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.084a3e25e64f4a01adf0849ddaf7715d",
+  "logical_id": "logical.4e0c2aadcf5a4c10882d6438e5a5c12c",
+  "name": "Skiff",
+  "kind": "generated",
+  "path": "Models/Blender/Skiff-75566bcfeadb/Skiff.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.efc9055c7767be04e8d2f02890da0794ccddf9a8fa09700bd2066adabb82b497",
+      "source_sha256": "52f72ab07c433888368f511d821381441d9086cc1f460d5e41fc7b20731fde37",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Skiff-75566bcfeadb/recipe.json",
+  "recipe_sha256": "e707db6810f4121e7fac2436b160b54357405b1cf5884fa0966c6d717df0b424",
+  "record_sha256": "7cf9c4f8892433491106e77774cdc51e793b967558697cb3b52d11c7e9b5718b"
+}

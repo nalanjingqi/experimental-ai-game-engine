@@ -1,0 +1,1462 @@
+{
+  "name": "Mist Beacon",
+  "parts": [
+    {
+      "id": "p0",
+      "shape": "lathe",
+      "at_xyz": [
+        0,
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "profile_m": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2.25,
+          13
+        ],
+        [
+          3.6,
+          14
+        ],
+        [
+          3.6,
+          14.8
+        ],
+        [
+          2.15,
+          15
+        ]
+      ],
+      "segments": 12
+    },
+    {
+      "id": "p1",
+      "shape": "lathe",
+      "at_xyz": [
+        0,
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#F5E8C8",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "profile_m": [
+        [
+          3,
+          2.05
+        ],
+        [
+          2.28,
+          13.05
+        ],
+        [
+          2.44,
+          13.32
+        ]
+      ],
+      "segments": 12
+    },
+    {
+      "id": "p2",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        1.4,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 3.8,
+      "height_m": 0.36,
+      "segments": 12
+    },
+    {
+      "id": "p3",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        14.7,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 3.7,
+      "height_m": 0.23,
+      "segments": 12
+    },
+    {
+      "id": "p4",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        16.9,
+        0
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 2.4
+      },
+      "radius_m": 1.3,
+      "height_m": 3.7,
+      "segments": 12
+    },
+    {
+      "id": "p5",
+      "shape": "lathe",
+      "at_xyz": [
+        0,
+        0,
+        0
+      ],
+      "material": {
+        "base_color": "#2A7876",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "profile_m": [
+        [
+          4.4,
+          19
+        ],
+        [
+          3.8,
+          19.35
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          0.45,
+          22
+        ],
+        [
+          0.18,
+          24
+        ]
+      ],
+      "segments": 12
+    },
+    {
+      "id": "p6",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        19.0,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 4.32,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p7",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        23.9,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 0.27,
+      "height_m": 0.8,
+      "segments": 12
+    },
+    {
+      "id": "p8",
+      "shape": "torus",
+      "at_xyz": [
+        0,
+        25,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38,
+        "emission_color": "#FFB64E",
+        "emission_energy": 0.6
+      },
+      "radius_m": 1.2,
+      "tube_m": 0.12,
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "segments": 28
+    },
+    {
+      "id": "p9",
+      "shape": "box",
+      "at_xyz": [
+        2.7,
+        7.8,
+        0.0
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p10",
+      "shape": "box",
+      "at_xyz": [
+        2.14,
+        17,
+        0.0
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p11",
+      "shape": "box",
+      "at_xyz": [
+        3.44,
+        15.45,
+        0.0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p12",
+      "shape": "box",
+      "at_xyz": [
+        2.54,
+        11.2,
+        0.0
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p13",
+      "shape": "box",
+      "at_xyz": [
+        2.3382685902179845,
+        7.8,
+        1.3499999999999999
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p14",
+      "shape": "box",
+      "at_xyz": [
+        1.853294364098699,
+        17,
+        1.0699999999999998
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p15",
+      "shape": "box",
+      "at_xyz": [
+        2.979127389018469,
+        15.45,
+        1.7199999999999998
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p16",
+      "shape": "box",
+      "at_xyz": [
+        2.1997045256124745,
+        11.2,
+        1.2699999999999998
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p17",
+      "shape": "box",
+      "at_xyz": [
+        1.3500000000000003,
+        7.8,
+        2.3382685902179845
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p18",
+      "shape": "box",
+      "at_xyz": [
+        1.0700000000000003,
+        17,
+        1.8532943640986987
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p19",
+      "shape": "box",
+      "at_xyz": [
+        1.7200000000000004,
+        15.45,
+        2.9791273890184686
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p20",
+      "shape": "box",
+      "at_xyz": [
+        1.2700000000000002,
+        11.2,
+        2.199704525612474
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p21",
+      "shape": "box",
+      "at_xyz": [
+        1.6532731788489269e-16,
+        7.8,
+        2.7
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p22",
+      "shape": "box",
+      "at_xyz": [
+        1.310372075087668e-16,
+        17,
+        2.14
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p23",
+      "shape": "box",
+      "at_xyz": [
+        2.1063924945334475e-16,
+        15.45,
+        3.44
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p24",
+      "shape": "box",
+      "at_xyz": [
+        1.5553014349171386e-16,
+        11.2,
+        2.54
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p25",
+      "shape": "box",
+      "at_xyz": [
+        -1.3499999999999996,
+        7.8,
+        2.3382685902179845
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p26",
+      "shape": "box",
+      "at_xyz": [
+        -1.0699999999999996,
+        17,
+        1.853294364098699
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p27",
+      "shape": "box",
+      "at_xyz": [
+        -1.7199999999999993,
+        15.45,
+        2.979127389018469
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p28",
+      "shape": "box",
+      "at_xyz": [
+        -1.2699999999999996,
+        11.2,
+        2.1997045256124745
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p29",
+      "shape": "box",
+      "at_xyz": [
+        -2.3382685902179845,
+        7.8,
+        1.3499999999999999
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p30",
+      "shape": "box",
+      "at_xyz": [
+        -1.853294364098699,
+        17,
+        1.0699999999999998
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p31",
+      "shape": "box",
+      "at_xyz": [
+        -2.979127389018469,
+        15.45,
+        1.7199999999999998
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p32",
+      "shape": "box",
+      "at_xyz": [
+        -2.1997045256124745,
+        11.2,
+        1.2699999999999998
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p33",
+      "shape": "box",
+      "at_xyz": [
+        -2.7,
+        7.8,
+        3.3065463576978537e-16
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p34",
+      "shape": "box",
+      "at_xyz": [
+        -2.14,
+        17,
+        2.620744150175336e-16
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p35",
+      "shape": "box",
+      "at_xyz": [
+        -3.44,
+        15.45,
+        4.212784989066895e-16
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p36",
+      "shape": "box",
+      "at_xyz": [
+        -2.54,
+        11.2,
+        3.110602869834277e-16
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p37",
+      "shape": "box",
+      "at_xyz": [
+        -2.338268590217985,
+        7.8,
+        -1.3499999999999994
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p38",
+      "shape": "box",
+      "at_xyz": [
+        -1.8532943640986992,
+        17,
+        -1.0699999999999996
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p39",
+      "shape": "box",
+      "at_xyz": [
+        -2.9791273890184695,
+        15.45,
+        -1.7199999999999993
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p40",
+      "shape": "box",
+      "at_xyz": [
+        -2.1997045256124745,
+        11.2,
+        -1.2699999999999994
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p41",
+      "shape": "box",
+      "at_xyz": [
+        -1.3500000000000012,
+        7.8,
+        -2.3382685902179836
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p42",
+      "shape": "box",
+      "at_xyz": [
+        -1.070000000000001,
+        17,
+        -1.8532943640986983
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p43",
+      "shape": "box",
+      "at_xyz": [
+        -1.7200000000000015,
+        15.45,
+        -2.9791273890184677
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p44",
+      "shape": "box",
+      "at_xyz": [
+        -1.2700000000000011,
+        11.2,
+        -2.1997045256124736
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p45",
+      "shape": "box",
+      "at_xyz": [
+        -4.959819536546781e-16,
+        7.8,
+        -2.7
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p46",
+      "shape": "box",
+      "at_xyz": [
+        -3.9311162252630037e-16,
+        17,
+        -2.14
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p47",
+      "shape": "box",
+      "at_xyz": [
+        -6.319177483600342e-16,
+        15.45,
+        -3.44
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p48",
+      "shape": "box",
+      "at_xyz": [
+        -4.6659043047514155e-16,
+        11.2,
+        -2.54
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p49",
+      "shape": "box",
+      "at_xyz": [
+        1.3500000000000003,
+        7.8,
+        -2.3382685902179845
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p50",
+      "shape": "box",
+      "at_xyz": [
+        1.0700000000000003,
+        17,
+        -1.8532943640986987
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p51",
+      "shape": "box",
+      "at_xyz": [
+        1.7200000000000004,
+        15.45,
+        -2.9791273890184686
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p52",
+      "shape": "box",
+      "at_xyz": [
+        1.2700000000000002,
+        11.2,
+        -2.199704525612474
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p53",
+      "shape": "box",
+      "at_xyz": [
+        2.3382685902179836,
+        7.8,
+        -1.3500000000000012
+      ],
+      "material": {
+        "base_color": "#203946",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.17,
+        11,
+        0.17
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p54",
+      "shape": "box",
+      "at_xyz": [
+        1.8532943640986983,
+        17,
+        -1.070000000000001
+      ],
+      "material": {
+        "base_color": "#895135",
+        "roughness": 0.54,
+        "metallic": 0
+      },
+      "size_m": [
+        0.18,
+        4,
+        0.18
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p55",
+      "shape": "box",
+      "at_xyz": [
+        2.9791273890184677,
+        15.45,
+        -1.7200000000000015
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "size_m": [
+        0.1,
+        1.35,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p56",
+      "shape": "box",
+      "at_xyz": [
+        2.1997045256124736,
+        11.2,
+        -1.2700000000000011
+      ],
+      "material": {
+        "base_color": "#A5FFF0",
+        "roughness": 0.54,
+        "metallic": 0,
+        "emission_color": "#A5FFF0",
+        "emission_energy": 1.2
+      },
+      "size_m": [
+        0.33,
+        1.35,
+        0.33
+      ]
+    },
+    {
+      "id": "p57",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        3,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 3.06,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p58",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        3.6,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 3,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p59",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        8,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 2.8,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p60",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        12.6,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 2.6,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p61",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        15.9,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 3.48,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p62",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        18.6,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 2.33,
+      "height_m": 0.18,
+      "segments": 12
+    },
+    {
+      "id": "p63",
+      "shape": "cylinder",
+      "at_xyz": [
+        0,
+        21.6,
+        0
+      ],
+      "material": {
+        "base_color": "#FFB64E",
+        "roughness": 0.54,
+        "metallic": 0.38
+      },
+      "radius_m": 1.05,
+      "height_m": 0.18,
+      "segments": 12
+    }
+  ]
+}

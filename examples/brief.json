@@ -1,0 +1,8 @@
+{
+  "brief": "Design a short trail to a golden lighthouse. Keep the player and add an interactive sign.",
+  "backend": "procedural",
+  "mode": "plan",
+  "background": false,
+  "variants": 2,
+  "seed": 41
+}

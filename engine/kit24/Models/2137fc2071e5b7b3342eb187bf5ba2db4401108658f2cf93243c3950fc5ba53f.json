@@ -1,0 +1,31 @@
+{
+  "id": "model.2137fc2071e5b7b3342eb187bf5ba2db4401108658f2cf93243c3950fc5ba53f",
+  "category": "model",
+  "file": "Models/2137fc2071e5b7b3342eb187bf5ba2db4401108658f2cf93243c3950fc5ba53f.glb",
+  "sha256": "2137fc2071e5b7b3342eb187bf5ba2db4401108658f2cf93243c3950fc5ba53f",
+  "name": "Wind Pavilion",
+  "bytes": 34876,
+  "details": {
+    "bounds": [
+      [
+        -4.300000190734863,
+        0.0,
+        -4.300000190734863
+      ],
+      [
+        4.300000190734863,
+        6.949999809265137,
+        4.300000190734863
+      ]
+    ],
+    "triangles": 340,
+    "vertices": 568,
+    "meshes": 20,
+    "instances": 20,
+    "materials": 6,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

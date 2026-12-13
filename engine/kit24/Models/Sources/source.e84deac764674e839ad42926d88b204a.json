@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.e84deac764674e839ad42926d88b204a",
+  "logical_id": "logical.3b3c8ed5cfff437db82967b69e05b7b1",
+  "name": "Ridge Pine",
+  "kind": "generated",
+  "path": "Models/Blender/Ridge_Pine-21cef66bfd7a/Ridge_Pine.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.d2a0b25ccd377f3745c22e04c2779bd6081cdcc7c1fa829094e147cfde57c136",
+      "source_sha256": "91e8a6c7971376887996432af4c7e6b5e925ca8c375c4aa13433c5059439dbbe",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Ridge_Pine-21cef66bfd7a/recipe.json",
+  "recipe_sha256": "572ca15db9a446582c63a3cea24887b2bf8924fc15eb94a12f4eba767639c963",
+  "record_sha256": "153abcb5439130ce432d68dbb9c467bc33db20abf1047970fc0031793b6f3673"
+}

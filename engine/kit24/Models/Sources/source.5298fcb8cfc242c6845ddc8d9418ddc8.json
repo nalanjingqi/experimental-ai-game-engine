@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.5298fcb8cfc242c6845ddc8d9418ddc8",
+  "logical_id": "logical.cb25f25c26fa45c8996e531f2ec03c1d",
+  "name": "Mist Beacon",
+  "kind": "generated",
+  "path": "Models/Blender/Mist_Beacon-2178cd4c6fc5/Mist_Beacon.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.de5103c1eeda585856a7b942a235ac63e52207c69290ce422dffaba12a1cf780",
+      "source_sha256": "408d094a0180f1301b37c7ec1f5a42027fda2971c0f973f4aa602b7f5e54d6d3",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Mist_Beacon-2178cd4c6fc5/recipe.json",
+  "recipe_sha256": "53efbfeb70d45fed20a79d170e6110bbbdeede6f3f7901a582e15d987423884c",
+  "record_sha256": "83328cc39fd7e434290e6c4e93d2e75766cb2436597e7f473306e04310ac1754"
+}

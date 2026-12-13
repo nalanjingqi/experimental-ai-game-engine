@@ -1,0 +1,31 @@
+{
+  "id": "model.76c9b275bcf55de977eda3bcb42e40899ade5d760a7b157b1dcd318941fb71ea",
+  "category": "model",
+  "file": "Models/76c9b275bcf55de977eda3bcb42e40899ade5d760a7b157b1dcd318941fb71ea.glb",
+  "sha256": "76c9b275bcf55de977eda3bcb42e40899ade5d760a7b157b1dcd318941fb71ea",
+  "name": "Tide Bridge LOD",
+  "bytes": 26140,
+  "details": {
+    "bounds": [
+      [
+        -2.1000000536441803,
+        -0.42000000178813934,
+        -4.0
+      ],
+      [
+        2.1000000536441803,
+        1.429999977350235,
+        4.0
+      ]
+    ],
+    "triangles": 252,
+    "vertices": 398,
+    "meshes": 15,
+    "instances": 15,
+    "materials": 6,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

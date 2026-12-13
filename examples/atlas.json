@@ -1,0 +1,8 @@
+{
+  "seed": 300,
+  "compose": {
+    "count": 4,
+    "structure": "hub",
+    "target_m": 820
+  }
+}

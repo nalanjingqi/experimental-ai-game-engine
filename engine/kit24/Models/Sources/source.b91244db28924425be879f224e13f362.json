@@ -1,0 +1,22 @@
+{
+  "format": "venus.model-source/1",
+  "source_id": "source.b91244db28924425be879f224e13f362",
+  "logical_id": "logical.7db5914a2b0947e698ed56920113af33",
+  "name": "Tide Bridge LOD",
+  "kind": "generated",
+  "path": "Models/Blender/Tide_Bridge_LOD-73e3d767bb12/Tide_Bridge_LOD.blend",
+  "origin": "Venus 2.3 / modules23 / lagoon",
+  "rights": "unverified",
+  "license": "",
+  "versions": [
+    {
+      "version": 1,
+      "asset": "model.76c9b275bcf55de977eda3bcb42e40899ade5d760a7b157b1dcd318941fb71ea",
+      "source_sha256": "dd105b9568780a9d1d4d8eeb7574ab5588dc28ea345152f740e7194f70a6ce3c",
+      "blender_version": "5.2.1 LTS"
+    }
+  ],
+  "recipe": "Models/Blender/Tide_Bridge_LOD-73e3d767bb12/recipe.json",
+  "recipe_sha256": "6afa36a18c4587c818e76c6b18c0c15430eb5c39c3c796d724e1c0e055f60112",
+  "record_sha256": "ff4d191381c1ccf50a0f905c60d2904564e1da0e765e5cc2f67da94307115a1f"
+}

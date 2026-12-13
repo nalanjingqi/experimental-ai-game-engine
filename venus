@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+sys.dont_write_bytecode = True
+_HERE = str(Path(__file__).resolve().parent)
+if _HERE not in sys.path:
+    sys.path.insert(0, _HERE)
+
+
+def main(arguments):
+    from engine.i18n import tr
+    args=list(arguments)
+    for i in (0, 2):
+        if args[i:i+1] == ["--lang"] and (i == 0 or args[0] == "--project"):
+            code = args[i+1].lower() if len(args)>i+1 else ""
+            if code not in ("en","zh","zh-cn","zh-hans"):
+                print(json.dumps({"ok":False,"error":{"code":"invalid_language","message":"Use en or zh-Hans"}}))
+                return 1
+            os.environ["VENUS_LANG"] = "en" if code == "en" else "zh-Hans"
+            del args[i:i+2]
+            break
+    if len(args)>=2 and args[0]=="--project":
+        path=Path(args[1]).expanduser().resolve()
+        if path.is_dir():path=path/"Venus.venus"
+        previous=os.environ.get("VENUS_PROJECT")
+        if not previous or path!=Path(previous).expanduser().resolve():
+            os.environ.pop("VENUS_SCENE",None)
+            if previous:os.environ.pop("VENUS_LIBRARY",None)
+        os.environ["VENUS_PROJECT"]=str(path)
+        args=args[2:]
+    try:
+        from engine import workspace, frames
+        from engine.api import TOOLS, invoke, mcp
+    except (OSError,ValueError,KeyError) as exc:
+        print(json.dumps({"ok":False,"error":{"code":"project_invalid","message":str(exc)}},ensure_ascii=False))
+        return 1
+    if args==["mcp"]:
+        mcp()
+        return 0
+    if args==["worker.stop"]:
+        from engine import playtest_live, worker
+        print(json.dumps({"ok":True,"stopped":worker.stop_all(),"stopped_sessions":playtest_live.stop_all()},ensure_ascii=False))
+        return 0
+    if not args or args[0] in ("-h","--help"):
+        print(tr("Usage  venus [--lang en or zh-Hans] [--project PATH] studio / TOOL '[JSON]' / mcp"))
+        for name,(description,_) in TOOLS.items():print("  "+name+"    "+description)
+        return 0
+    if args[0]=="studio":
+        env=workspace.runtime_env()
+        native_bin=frames.native_binary()
+        env.update(VENUS_PYTHON=sys.executable,VENUS_CLI=str(Path(__file__).resolve()),VENUS_NATIVE_BIN=native_bin)
+        proc=subprocess.Popen([native_bin,"--studio",str(workspace.MANIFEST),*args[1:]],env=env)
+        print(json.dumps({"ok":True,"pid":proc.pid,"project":str(workspace.MANIFEST),"runtime":"VenusNative"},ensure_ascii=False))
+        return 0
+    job=None
+    if len(args)>=3 and args[0]=="--job":
+        job=Path(args[1]);args=args[2:]
+    try:
+        if len(args)>2:raise ValueError(tr("Pass parameters as a single JSON object"))
+        raw=args[1] if len(args)==2 else "{}"
+        if raw.startswith("@"):raw=Path(raw[1:]).read_text(encoding="utf-8")
+        params=json.loads(sys.stdin.read() if raw=="-" else raw)
+        reply=invoke(args[0],params)
+    except (ValueError, KeyError, OSError, RecursionError) as err:
+        reply={"ok":False,"error":{"code":"command_error","message":str(err)}}
+    response=json.dumps(reply,ensure_ascii=False,indent=2)
+    if job:
+        tmp=job.with_suffix(".partial")
+        tmp.write_text(response,encoding="utf-8")
+        tmp.replace(job)
+    else:print(response)
+    return 0 if reply["ok"] else 1
+
+
+if __name__=="__main__":
+    try:
+        raise SystemExit(main(sys.argv[1:]))
+    except BrokenPipeError:
+        sys.stdout = None
+        raise SystemExit(0)

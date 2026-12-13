@@ -1,0 +1,31 @@
+{
+  "id": "model.570a07795a43e6bb499213c36d2d288686b1905a610dc4e9cac86840f65596b4",
+  "category": "model",
+  "file": "Models/570a07795a43e6bb499213c36d2d288686b1905a610dc4e9cac86840f65596b4.glb",
+  "sha256": "570a07795a43e6bb499213c36d2d288686b1905a610dc4e9cac86840f65596b4",
+  "name": "Amber Maple",
+  "bytes": 40208,
+  "details": {
+    "bounds": [
+      [
+        -3.659999966621399,
+        0.0,
+        -3.0500000715255737
+      ],
+      [
+        3.4499998092651367,
+        7.8500001430511475,
+        3.179999828338623
+      ]
+    ],
+    "triangles": 404,
+    "vertices": 904,
+    "meshes": 10,
+    "instances": 10,
+    "materials": 8,
+    "images": 0
+  },
+  "tags": [
+    "model"
+  ]
+}

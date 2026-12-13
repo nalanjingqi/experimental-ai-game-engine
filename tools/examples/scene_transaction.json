@@ -1,0 +1,28 @@
+{
+  "request_id": "build-pedestal-01",
+  "base_revision": 0,
+  "dry_run": true,
+  "preview": {"target": "lamp", "width": 800, "height": 500},
+  "checks": {"max_entities": 3, "required_ids": ["base", "lamp"]},
+  "steps": [
+    {
+      "op": "scene.apply",
+      "operations": [
+        {"op": "add_primitive", "id": "base", "shape": "box", "at_xyz": [0, 0, 0],
+         "size_m": [2, 1.5, 2], "material": {"base_color": "#288883", "roughness": 0.3}}
+      ]
+    },
+    {
+      "op": "scene.compose",
+      "action": "place_on_surface",
+      "id": "lamp",
+      "on_entity": "base",
+      "attach_as_child": true,
+      "primitive": {"shape": "sphere", "radius_m": 0.43}
+    },
+    {
+      "op": "scene.apply",
+      "operations": [{"op": "translate", "id": "lamp", "space": "world", "delta_m": [0.25, 0, 0]}]
+    }
+  ]
+}
