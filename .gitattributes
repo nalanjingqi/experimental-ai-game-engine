@@ -4,6 +4,7 @@
 *.bin binary
 *.gz binary
 *.png binary
+*.webp binary
 *.wav binary
 *.jsonl text eol=lf
 *.metal text eol=lf

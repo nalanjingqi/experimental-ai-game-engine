@@ -1,27 +1,115 @@
-# 试验性ai游戏引擎
+<h1 align="center">试验性ai游戏引擎</h1>
 
-**Experimental AI Game Engine · Venus Engine 3.0**
+<p align="center">
+  <strong>Venus Engine 3.0 · Experimental AI Game Engine</strong><br>
+  Lightweight 3D engine · Fully AI-driven creation<br>
+  <a href="locales/README.zh-Hans.md">简体中文</a> · <a href="#get-started">Quick start</a> · <a href="docs/mcp.md">MCP</a> · <a href="docs/tools.md">82 tools</a> · <a href="LICENSE">MIT</a>
+</p>
 
-[中文说明](locales/README.zh-Hans.md) · [English quick start](#get-started) · [MCP 接入](locales/mcp.zh-Hans.md) · [MCP setup](docs/mcp.md) · [MIT](LICENSE)
+<p align="center">
+  <a href="docs/windglass/overlook.webp"><img width="100%" src="docs/windglass/reach.webp" alt="Windglass Reach. A cartographer looks across a waterfall as windmills, a golden orrery and a red cape move in the wind."></a><br>
+  <sub><strong>Windglass Reach · 风璃海岬</strong> · Metal · 8 s loop · <a href="docs/windglass/overlook.webp">1080p still</a></sub>
+</p>
 
-维纳斯引擎是一款面向 Apple 芯片 Mac 的实验性 3D 游戏引擎。你可以让 AI 设计路线、放置模型、拍摄游戏画面并运行试玩，再在编辑器中比较候选方案，决定是否应用修改。
+<p align="center">
+  <a href="docs/windglass/coast.webp"><img width="32%" src="docs/windglass/coast.webp" alt="The windmills and red roofs above the western shore"></a>
+  <a href="docs/windglass/tide.webp"><img width="32%" src="docs/windglass/tide.webp" alt="Veilfall and the aqueduct seen from water level"></a>
+  <a href="docs/windglass/ring.webp"><img width="32%" src="docs/windglass/ring.webp" alt="The observatory and its suspended crystal above the village"></a>
+</p>
 
-Venus is an experimental 3D game engine for Apple silicon Macs. Use Studio, the command line or a local MCP client to build a world. An agent can propose a change, capture several views and play through a route. Review the results in Studio before accepting a proposal.
+**Give an agent a goal and let it work inside the engine.** It can edit the world, identify an object at a screen pixel, play a route, fix a failed interaction and show you the result. The entire workflow can run through tools. You can also open Studio on an Apple silicon Mac and take over at any point.
 
-![雾灯塔 · Mist Beacon in the Tidal Isles sample](docs/beacon.png)
+维纳斯引擎让 AI 从设计、搭景到试玩、修正，直接操作三维世界。查看[中文介绍与实测数据](locales/README.zh-Hans.md)或[接入本地 MCP](locales/mcp.zh-Hans.md)。
 
-*引擎实机渲染 · Native Metal capture from the `view.tower` camera, using the included [procedural assets](docs/assets.md).*
+<details>
+<summary>Behind the shot · 46 mesh groups, 9 cameras, 1,456,387 triangles</summary>
 
-| 起点 · Start here | 简体中文 | English |
-| --- | --- | --- |
-| Studio | [安装、启动与切换语言](locales/README.zh-Hans.md) | [Build and run](docs/build.md) |
-| AI | [连接本地 MCP 服务](locales/mcp.zh-Hans.md) | [Connect an MCP client](docs/mcp.md) |
-| API | [82 个工具与必填参数](locales/tools.zh-Hans.md) | [82 tools and required arguments](docs/tools.md) |
-| Workflow | [创建工程与测试世界](locales/README.zh-Hans.md#新建项目) | [Plan, review and apply an edit](docs/authoring.md) |
+An AI agent wrote the geometry and camera scripts for this original environment. The near flowers and the distant observatory move at different speeds as the camera advances. A script turns the sails, bends the cape and moves the water before each capture. Venus rendered 192 frames at 24 fps. The inline WebP plays at 12 fps.
+
+The views above come from the native Metal renderer. This is a scripted camera study. The repository includes the [captures](docs/windglass/), while the scene project and its models stay separate. The playable starter is **Windmill Station**.
+
+</details>
+
+## How an AI agent builds a game
+
+The agent makes the design decisions. Venus gives it a way to act on them and measure the outcome. The same [82 tools](docs/tools.md) are available through the CLI and the standard local MCP server. Your client supplies the language model. Venus itself needs no model download, API key or listening web server.
+
+| What the agent needs to know | What it can do in Venus |
+| --- | --- |
+| Where can a path go? | Read the revision, player and cameras with `project.describe` and `scene.query`. Use `scene.spatial` to check slope, overlap and lines of sight. |
+| What should change together? | Group a path, bridge, sign and rule in `scene.transaction`. Preview the edits against a specific revision before committing. |
+| What does the player see? | `frame.capture` returns color, depth and object IDs. `frame.pick` maps a screen pixel back to the object and its material, so the agent can identify a tree obscuring a landmark. |
+| Does the level work? | Drive the character with `playtest.run`. Check that a rule fired or a quest variable changed. With `playtest.session`, the simulation pauses between decisions so the agent can choose its next input. |
+| Which version should ship? | Compare views, routes and costs with `review.compare`. Retest the selected draft with `review.submit`. A pending proposal leaves the active scene intact. `scene.accept` checks the baseline before applying it. |
+
+### One brief, two playable routes
+
+> Build a trail to a golden lighthouse. Keep the player and add a sign that responds to interaction.
+
+We ran the [included brief](examples/brief.json) with seed 41 in a fresh sandbox. The local procedural planner generated both layouts. Each returned three views and a native playtest.
+
+| Draft | Distance travelled | Sign rule | Player reached the target |
+| --- | ---: | --- | --- |
+| A · Direct path | 17.2 m | Passed | Passed |
+| B · Curved path | 24.6 m | Passed | Passed |
+
+The curved route added 7.4 m of walking. Both passed all four assertions. Submitting A for review left the live scene at revision 0. [Reproduce the comparison](docs/authoring.md#compare-candidates-before-applying-an-edit).
+
+<details>
+<summary>Let your model design the alternatives</summary>
+
+The example above runs offline. For model-authored drafts, start an `external` run from a trusted host. Connect the agent to a separate MCP process scoped to that run. From the repository root, after creating First Valley, run the following commands.
+
+```sh
+RUN=$(./venus --project ../FirstValley creation.start \
+  '{"brief":"Design a direct path and a scenic path to an interactive beacon.","backend":"external","variants":2}' \
+  | python3 -c 'import json,sys; print(json.load(sys.stdin)["result"]["run_id"])') &&
+printf 'VENUS_CREATION_RUN=%s\n' "$RUN" &&
+VENUS_CREATION_RUN="$RUN" ./venus --project ../FirstValley mcp
+```
+
+The first command prints the run variable. The last command starts a stdio server that waits for an MCP client. For a client-managed process, use the printed variable and the same project in the launch settings. This restricted session exposes 16 tools, including `creation.context` and `creation.offer`. The agent can submit a plan with grouped edits, camera views and a route with assertions, inspect failures and offer a repair. Project switching, acceptance and export stay with the host.
+
+The [standard MCP configuration](docs/mcp.md) has broader write access. Use it with a trusted client. A request to preview changes alone does not enforce isolation.
+
+</details>
+
+## What makes Venus lightweight
+
+Venus compiles its own Swift runtime and Metal shaders. The CLI, MCP server and portable tests use the Python standard library. The editor opens the supplied examples without Blender. Install Blender for model generation and editable reimports, and FFmpeg for video encoding.
+
+| What we measured | Size | Scope |
+| --- | ---: | --- |
+| Engine source | **1.84 MiB** | CLI, Python engine and native build script, Swift and Metal sources, including the launcher |
+| Native build | **3.65 MiB** | `VenusEngine`, `default.metallib` and the `Venus` launcher combined |
+| Example game ZIP | **1.65 MiB** | Compressed [River Atlas](#build-a-world) export with seed 300, three regions and eight referenced dependencies |
+
+Sizes are rounded measurements on an Apple M4 with Xcode 27.2. The first two exclude sample assets, documentation media, development tools and a bundled Python interpreter. They do not measure total download size, installed Studio size or RAM. Game size varies with content.
+
+<details>
+<summary>Check the numbers on your Mac</summary>
+
+From a Git clone, run `make all` and the [River Atlas commands](#build-a-world), including the ZIP export. The totals below are in bytes. Divide each by 1,048,576 for MiB.
+
+```sh
+git ls-files -z -- venus 'engine/*.py' 'native/*.py' 'native/*.swift' 'native/*.metal' 'desktop/*.swift' | xargs -0 wc -c | tail -1
+wc -c native/build/VenusEngine native/build/default.metallib desktop/build/Venus
+wc -c ../RiverAtlas.zip
+```
+
+</details>
+
+The engine also limits how much content it needs at once. `world.stream` can prefetch nearby cells and evict unpinned cells under a memory budget. Imported models use SHA-256 IDs. `project.audit` counts triangles per instance and bytes per unique model, so placing a second copy has a visible geometry cost without duplicating the mesh file. The [game exporter](engine/distribution.py) collects referenced assets and leaves the editor, source history and unused versions behind.
+
+## From one model to an open world
+
+- **Model and reuse.** An agent can combine arches, tubes and lathed shapes in `model.generate`, then specify materials, bevels, arrays and boolean operations. The Blender workflow produces an editable source file, a recipe and a runtime GLB. After changing a bridge pier, preview the new version and choose which instances to update.
+- **Shape the landscape.** Use `world.patch` to edit terrain across cells. Then scatter vegetation with `world.biome` using slope, elevation and water levels while preserving roads and protected areas.
+- **Test quests and travel.** `story.plan` checks branches, prerequisites and dead ends. `atlas.route` plans travel across regions. `atlas.verify` runs native checks for quest order, save recovery and endings.
 
 ## Get started
 
-Use an Apple silicon Mac with Xcode, the Metal compiler and Python 3.9 or newer. The supplied fixtures work offline. Blender is optional for opening the examples and required for generating and reimporting editable models.
+Use an Apple silicon Mac with Xcode, the Metal compiler and Python 3.9 or newer. The supplied fixtures work offline. Use the [build guide](docs/build.md) to check prerequisites.
 
 Clone the source and start Studio. To run in Chinese, select **Language → Simplified Chinese** after launch.
 
@@ -76,7 +164,15 @@ Tool names, arguments, IDs, project files and asset paths stay in English. Langu
 ./venus --project ../FirstValley creation.start @examples/brief.json
 ```
 
-The [sample brief](examples/brief.json) plans a short trail to a lighthouse. Follow the [authoring walkthrough](docs/authoring.md) to generate two drafts and compare them before committing either one.
+The [sample brief](examples/brief.json) requests two routes to a lighthouse. Copy the returned `result.run_id` into `RUN`.
+
+```sh
+RUN='replace-with-the-returned-run-id'
+./venus --project ../FirstValley creation.resume "{\"run_id\":\"$RUN\",\"action\":\"run\",\"mode\":\"draft\"}"
+./venus --project ../FirstValley review.compare "{\"run_id\":\"$RUN\"}"
+```
+
+Use the [authoring walkthrough](docs/authoring.md) to submit, accept or reject a candidate.
 
 ## Build a world
 
@@ -87,7 +183,20 @@ The [sample brief](examples/brief.json) plans a short trail to a lighthouse. Fol
 ./venus --project ../RiverAtlas studio
 ```
 
-The first command ranks candidate layouts for a four-region world. The other commands create and test the default three-region story. For a standalone game, use `./venus --project ../RiverAtlas build.export '{"output":"../RiverAtlas.app"}'` after `make all`. The output path must be new.
+The first command ranks candidate layouts for a four-region world. The other commands create and test the default three-region story. In our run, the native verifier checked all three endings and restored a save on each route. After `make all`, export to a new path. Use `.app` in place of `.zip` for an unpacked game.
+
+```sh
+./venus --project ../RiverAtlas build.export '{"output":"../RiverAtlas.zip"}'
+```
+
+<details>
+<summary>Included sample art · Mist Beacon</summary>
+
+![Mist Beacon in Tidal Isles](docs/beacon.png)
+
+A native capture from `view.tower` using the [included procedural assets](docs/assets.md).
+
+</details>
 
 | Area | Entry points |
 | --- | --- |
@@ -108,7 +217,7 @@ The first command ranks candidate layouts for a four-region world. The other com
 - [locales](locales/) contains Simplified Chinese text. English lives in the source.
 - [tests](tests/) and [tools](tools/) contain regression suites, sample generators and release checks.
 
-This is a source checkout. No API keys, private model collections, installed applications or version history are included.
+This source checkout excludes private model collections, API keys and prebuilt applications.
 
 ## License
 

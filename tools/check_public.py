@@ -12,7 +12,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "docs/starter-assets.sha256"
 PACKAGES = ("ArtLibrary", "Station", "engine/kit24")
-BINARY = {".blend", ".glb", ".png", ".wav", ".bin", ".gz"}
+BINARY = {".blend", ".glb", ".png", ".webp", ".wav", ".bin", ".gz"}
 LOCAL = {".git", ".venv", ".venus", "build", "__pycache__"}
 TEXT_TYPES = {".swift", ".metal", ".py", ".venus", ".json", ".jsonl", ".md", ".txt", ".sha256", ".command"}
 PRIVATE = re.compile(rb"/(?:Users|home|private/var/folders)/[A-Za-z0-9_.-]+|[A-Za-z]:\\Users\\[A-Za-z0-9_.-]+")

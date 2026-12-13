@@ -11,6 +11,9 @@ The checkout ships a small, self-contained library for the editor, command line 
 | [ArtLibrary/Rigs](../ArtLibrary/Rigs/) and [Animation](../ArtLibrary/Animation/) | TrailBot, its skeleton, motion curves, clip index and state data | [Motion generator](../tools/starter_motion.py) |
 | [Station](../Station/) | Windmill Station scene, environment, movement and physics settings | Text fixtures for the engine's built-in geometry and simulation |
 | [beacon.png](beacon.png) | Native Metal capture of the Mist Beacon | Tidal Isles sample, `view.tower` |
+| [Windglass Reach](windglass/) | Four static WebPs and an eight-second loop for both READMEs | A separate original 46-mesh environment captured with Venus Metal |
+
+The Windglass images are documentation media. The source scene, its models and the Blender project are separate from the starter library. The four stills come from the `origin`, `coast`, `tide` and `ring` cameras. The loop uses a scripted camera move and animated geometry, rendered at 24 fps and encoded for the web at 12 fps. The game exporter does not bundle these images.
 
 The kit stores editable Blender files, recipes, model history and optimized GLB exports. Copies of the exported meshes appear in the source records and the runtime directories so that reimport and version history work without the original build directory.
 
